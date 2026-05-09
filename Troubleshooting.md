@@ -3,7 +3,7 @@
 Solutions to common issues. Symptom-organized — find your symptom, jump
 to the fix. If your problem isn't listed, file an issue at
 [github.com/EtherAura/Kartend/issues](https://github.com/EtherAura/Kartend/issues)
-with the relevant log excerpt (see [Logging & Diagnostics](Logging-and-Diagnostics.md)
+with the relevant log excerpt (see [Logging & Diagnostics](Logging-and-Diagnostics)
 for capturing useful output).
 
 ## Quick logging refresher
@@ -20,7 +20,7 @@ KARTEND_LOG_RULES="kartend.searchdiag.debug=true" kartend
 ```
 
 For specific debug categories see [Logging & Diagnostics →
-Categories](Logging-and-Diagnostics.md#logging-categories).
+Categories](Logging-and-Diagnostics#logging-categories).
 
 For a debug build with assertions and full debug output:
 
@@ -36,7 +36,7 @@ For a debug build with assertions and full debug output:
 | Likely cause | Fix |
 |---|---|
 | Wrong **Extensions** filter | Settings → Paths → set extensions to match your files (e.g. `pdf,epub`) or leave blank to accept any. |
-| Folder is empty or contains only subfolders | Enable `includeContentSubfolders=true` to surface nested folders as virtual subcollections. See [Collections → Folder browsing](Collections.md#folder-browsing-treating-subfolders-as-collections). |
+| Folder is empty or contains only subfolders | Enable `includeContentSubfolders=true` to surface nested folders as virtual subcollections. See [Collections → Folder browsing](Collections#folder-browsing-treating-subfolders-as-collections). |
 | Hidden folders | Enable `showHiddenFolders=true` if your media lives in dot-prefixed directories. |
 | Path typo or bad permissions | Verify the path exists and is readable: `ls -la "<mediaDirectory>"`. |
 | Path has environment variables | `$HOME`, `$XDG_*` are **not** expanded — use `~` or absolute paths. |
@@ -80,7 +80,7 @@ a soft reload (re-renders without re-scanning).
 | Unsupported image format | Convert to `png`, `jpg`, `jpeg`, or `webp`. |
 | Artwork in nested folders | Enable `includeArtworkSubfolders=true`. |
 | Large artwork directory still loading | Artwork loads asynchronously in batches. Wait a few seconds; the in-memory + disk cache speeds up subsequent opens. |
-| Custom artwork type | Standard auto-discovery doesn't apply. Add a manual link via right-click → **Edit artwork links…**. See [Artwork → Custom artwork types](Artwork.md#custom-artwork-types). |
+| Custom artwork type | Standard auto-discovery doesn't apply. Add a manual link via right-click → **Edit artwork links…**. See [Artwork → Custom artwork types](Artwork#custom-artwork-types). |
 
 ### Artwork looks fuzzy or pixelated
 
@@ -130,7 +130,7 @@ exec /path/to/weird-launcher --media "$1"
 ```
 
 Then point `launcherPath` at the script. See [Launchers →
-Recipes](Launchers.md#recipes).
+Recipes](Launchers#recipes).
 
 ### RetroArch launches without a core
 
@@ -193,7 +193,7 @@ mediaDirectory/My Game.sfc
 videoDirectory/My Game.mp4
 ```
 
-See [Video Previews](Video-Previews.md).
+See [Video Previews](Video-Previews).
 
 ### Audio plays but video is black
 
@@ -275,7 +275,7 @@ If Kartend is sitting at the grid and using non-trivial CPU:
   background.
 - Disable parallax (`wallpaperParallax=false`).
 - Disable backdrop blur (`toolbarBackdropBlur=false`).
-- Disable [attract mode](Attract-Mode.md) if it's running (it
+- Disable [attract mode](Attract-Mode) if it's running (it
   re-paints the viewport).
 
 If idle CPU is still high, file an issue with the active collection's
@@ -308,7 +308,7 @@ the database was deleted (or Kartend can't write to it):
 
 - Custom fields don't survive database deletion.
 - They aren't included in `.kart` exports (configuration only — see
-  [Backup & Sharing](Backup-and-Sharing.md)).
+  [Backup & Sharing](Backup-and-Sharing)).
 - If you have a backup of the database file, restore it.
 
 ## Settings issues
@@ -335,7 +335,7 @@ Workaround: close and reopen the dialog.
 Some fields are non-propagatable on purpose: paths (`mediaDirectory`,
 `artworkDirectory`, etc.), launcher path, parent linkage, extensions.
 The Apply Settings Dialog grays these out regardless of the category
-checkbox. See [Settings Dialog → Apply Settings](Settings-Dialog.md#apply-settings)
+checkbox. See [Settings Dialog → Apply Settings](Settings-Dialog#apply-settings)
 for the propagatable-field list.
 
 ## Keyboard / input
@@ -439,10 +439,10 @@ For build, dependency, and install issues see
 
 ## Where to next
 
-- [Logging & Diagnostics](Logging-and-Diagnostics.md) — every diagnostic
+- [Logging & Diagnostics](Logging-and-Diagnostics) — every diagnostic
   toggle
-- [File Locations](File-Locations.md) — where state lives, recovery paths
-- [Configuration Reference](Configuration-Reference.md) — every config key
+- [File Locations](File-Locations) — where state lives, recovery paths
+- [Configuration Reference](Configuration-Reference) — every config key
 - [Building](https://github.com/EtherAura/Kartend/blob/main/docs/building.md) — build dependencies, common build errors
 
 ## Still stuck?

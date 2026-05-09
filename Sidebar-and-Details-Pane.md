@@ -20,7 +20,7 @@ its tabs.
 - **Right-click any item → Properties** also toggles.
 - Gamepad **Y** button (default, rebindable) toggles too.
 
-The sidebar is **forced hidden** in [Cover Flow view](View-Modes.md#cover-flow-view)
+The sidebar is **forced hidden** in [Cover Flow view](View-Modes#cover-flow-view)
 so the carousel takes the full viewport. When you switch away from
 Cover Flow, your `sidebarVisible` preference returns. (The forced-hide
 flag is in-memory only — it doesn't overwrite the saved preference.)
@@ -106,7 +106,7 @@ Per-item, updates as you move selection. Sections:
 
 A horizontally-scrollable strip of every artwork type the item has —
 auto-discovered standard types plus per-collection custom types plus
-per-item manual links. See [Artwork](Artwork.md) for the type model.
+per-item manual links. See [Artwork](Artwork) for the type model.
 
 - Each tab in the gallery is one type (`boxfront`, `screenshot`, etc.).
 - **Click** a type tab to display it large above.
@@ -114,7 +114,7 @@ per-item manual links. See [Artwork](Artwork.md) for the type model.
   (configurable modifier).
 - A **video tile** appears as the last gallery entry if the item has a
   preview video — clicking expands the video player. See
-  [Video Previews](Video-Previews.md).
+  [Video Previews](Video-Previews).
 - Missing artwork tiles show a placeholder image (or hatch pattern,
   per-collection `placeholderArtwork`).
 
@@ -126,12 +126,12 @@ per-item manual links. See [Artwork](Artwork.md) for the type model.
 | File path | Item's file path (truncated; hover for tooltip with full path) |
 | File size | Bytes / KiB / MiB / GiB |
 | Last modified | File mtime |
-| **Manual file** | Per-item manual link (PDF, EPUB, manual page). Clickable. See [Item Metadata](Item-Metadata.md#manual-files). |
+| **Manual file** | Per-item manual link (PDF, EPUB, manual page). Clickable. See [Item Metadata](Item-Metadata#manual-files). |
 | **Launcher override** | Per-item launcher choice if set. Shows the launcher name. |
-| **Custom fields** | User-defined key/value pairs from the [Custom Fields Dialog](Item-Metadata.md#custom-fields). |
+| **Custom fields** | User-defined key/value pairs from the [Custom Fields Dialog](Item-Metadata#custom-fields). |
 | **Play count** | From `play_count` in the database (Statistics dialog drives this too). |
 | **Last played** | From `last_played`. Format: `5 minutes ago`, `Yesterday`, etc. |
-| **Time played** | Sum from `launch_history` (only populated if [runtime detection](Splash-and-Now-Playing.md#runtime-detection) is enabled). |
+| **Time played** | Sum from `launch_history` (only populated if [runtime detection](Splash-and-Now-Playing#runtime-detection) is enabled). |
 
 #### Video preview player
 
@@ -144,7 +144,7 @@ clicking the video tile in the gallery expands an embedded player:
 - Pauses when selection changes (so the next-item's video can take
   over)
 
-See [Video Previews](Video-Previews.md) for formats and tuning.
+See [Video Previews](Video-Previews) for formats and tuning.
 
 ### Collection tab
 
@@ -272,11 +272,11 @@ serif details pane.
 
 ## Where to next
 
-- [View Modes](View-Modes.md) — Cover Flow auto-hides the sidebar
-- [Themes & Appearance](Themes-and-Appearance.md) — for backgrounds,
+- [View Modes](View-Modes) — Cover Flow auto-hides the sidebar
+- [Themes & Appearance](Themes-and-Appearance) — for backgrounds,
   fonts, and global theming
-- [Item Metadata](Item-Metadata.md) — what shows up in the Item tab
-- [Video Previews](Video-Previews.md) — the gallery's video tile
+- [Item Metadata](Item-Metadata) — what shows up in the Item tab
+- [Video Previews](Video-Previews) — the gallery's video tile
 
 ## For developers
 

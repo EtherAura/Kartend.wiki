@@ -46,7 +46,7 @@ scroll is primary.
 ### Sidebar interaction
 
 When the **Expand** sidebar is docked (see
-[Sidebar & Details Pane](Sidebar-and-Details-Pane.md)), the available
+[Sidebar & Details Pane](Sidebar-and-Details-Pane)), the available
 grid area shrinks. To avoid awkwardly-sized tiles, Kartend supports an
 **alternate `gridWidth`** that takes effect when the sidebar is hidden:
 
@@ -59,7 +59,7 @@ Set both if you toggle the sidebar often.
 
 ### Performance
 
-Grid view uses [virtual scrolling](Search-Sort-Filter.md#performance):
+Grid view uses [virtual scrolling](Search-Sort-Filter#performance):
 only the visible rows are materialized. A 100,000-item collection
 renders the same as a 100-item one. The pixmap cache budget
 (`pixmapCacheSizeMB` global, default 50) bounds memory.
@@ -84,7 +84,7 @@ scroll appears only when columns overflow.
 List view honors keyboard repeat tuned for fast scrolling: see
 `listKeyboardRepeatIntervalMs` (default `50`) and
 `listClickHoldRepeatIntervalMs` (default `80`) under
-[Configuration Reference](Configuration-Reference.md#keyboard-repeat).
+[Configuration Reference](Configuration-Reference#keyboard-repeat).
 Holding `↓` in List view scrolls roughly 5× faster than in Grid by
 default — tune to taste.
 
@@ -114,7 +114,7 @@ scroll.
 - **Video-first**: if the selected item has a preview video in the
   collection's `videoDirectory`, it plays full-screen in the Cover Flow
   center tile instead of artwork. Falls back to artwork when no video
-  is available. See [Video Previews](Video-Previews.md).
+  is available. See [Video Previews](Video-Previews).
 - Keyboard: `←` / `→` move selection along the carousel. `Enter`
   launches. `Ctrl+1`–`4` switch to another mode.
 
@@ -167,7 +167,7 @@ Three ways:
    Flow), `Ctrl+4` (Horizontal).
 3. **Settings Dialog** — Appearance tab → **View Type** dropdown.
    Useful when you want to flip multiple collections at once via the
-   [scope selector](Settings-Dialog.md#scope-selector).
+   [scope selector](Settings-Dialog#scope-selector).
 
 ### Hiding view buttons in the toolbar
 
@@ -182,7 +182,7 @@ toolbarShowHorizontalViewButton=false
 ```
 
 The keyboard shortcuts and the **View → Layout** menu still work; only
-the toolbar buttons are hidden. See [Toolbar & Menus](Toolbar-and-Menus.md#customization).
+the toolbar buttons are hidden. See [Toolbar & Menus](Toolbar-and-Menus#customization).
 
 You can also rename buttons:
 
@@ -202,7 +202,7 @@ once:
 1. Set the desired view on a representative collection.
 2. Open Settings → use the **Apply To Selected** workflow with the
    **Appearance** category checked. See
-   [Settings Dialog](Settings-Dialog.md#apply-settings).
+   [Settings Dialog](Settings-Dialog#apply-settings).
 
 ---
 
@@ -211,7 +211,7 @@ once:
 Across all view modes, the selected item is marked by a translucent
 **selection overlay** painted on top of the tile, tinted by
 `selectionColor` (per-collection, see
-[Themes & Appearance](Themes-and-Appearance.md#colors)). When you
+[Themes & Appearance](Themes-and-Appearance#colors)). When you
 move selection — arrow keys, mouse click, gamepad, alphabetic jump
 — the overlay **glides** from the previous tile to the new one
 rather than jump-cutting. The animation is short (matching the
@@ -259,4 +259,4 @@ Specifics:
   engine, wiring it into `ScrollManager::switchViewMode()`, adding the
   toolbar button + menu entry + keyboard shortcut, adding visibility
   & label keys to `GeneralSettings`, and updating
-  [Configuration Reference](Configuration-Reference.md).
+  [Configuration Reference](Configuration-Reference).

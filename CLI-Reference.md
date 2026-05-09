@@ -6,7 +6,7 @@ collection on launch, importing or exporting `.kart` packages from a
 script, and the standard Qt help / version flags.
 
 For environment variables (logging, diagnostics) see
-[Logging & Diagnostics](Logging-and-Diagnostics.md).
+[Logging & Diagnostics](Logging-and-Diagnostics).
 
 ## Synopsis
 
@@ -84,7 +84,7 @@ kartend --import-kart ~/backups/gb.kart \
 | `overwrite` | Replace the existing collection. |
 | `merge` | Combine — existing fields stay, imported fills in blanks. |
 
-See [Backup & Sharing → Conflict policies](Backup-and-Sharing.md#conflict-policies)
+See [Backup & Sharing → Conflict policies](Backup-and-Sharing#conflict-policies)
 for the full semantics.
 
 ### Standard Qt options

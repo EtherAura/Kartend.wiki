@@ -93,7 +93,7 @@ What you can't do:
 
 - Set per-collection appearance (no INI section to edit)
 - Add subcollections under a playlist
-- Use the [Apply Settings](Settings-Dialog.md#apply-settings) workflow
+- Use the [Apply Settings](Settings-Dialog#apply-settings) workflow
   to/from a playlist
 
 ## Import / export
@@ -102,7 +102,7 @@ What you can't do:
 
 Right-click a playlist tile → **Export Playlist…** (or use the future
 Backup section in Settings, which integrates with the
-[`.kart` package](Backup-and-Sharing.md) format too).
+[`.kart` package](Backup-and-Sharing) format too).
 
 Two formats:
 
@@ -189,7 +189,7 @@ empty (or partial).
 
 For sharing across machines, M3U with absolute paths is more portable
 *if* both machines have items at the same paths. Otherwise, share the
-[`.kart` package](Backup-and-Sharing.md) format which can include the
+[`.kart` package](Backup-and-Sharing) format which can include the
 underlying collections too.
 
 ### Backup all playlists at once
@@ -223,11 +223,11 @@ reserved_kind ('' or            source_path
 
 ## Where to next
 
-- [Item Metadata](Item-Metadata.md) — custom fields, manual files,
+- [Item Metadata](Item-Metadata) — custom fields, manual files,
   artwork links per item
-- [Backup & Sharing](Backup-and-Sharing.md) — `.kart` package format
+- [Backup & Sharing](Backup-and-Sharing) — `.kart` package format
   for full-collection (and playlist) transfer
-- [Search, Sort & Filter](Search-Sort-Filter.md) — searching inside a
+- [Search, Sort & Filter](Search-Sort-Filter) — searching inside a
   playlist works the same as inside a collection
 
 ## For developers

@@ -96,7 +96,7 @@ When auto-discovery picks the wrong image, or when you want to attach
 art to a custom type, use **manual links**:
 
 - Right-click an item → **Edit artwork links…** opens the
-  [Item Artwork Links Dialog](Item-Metadata.md#item-artwork-links-dialog).
+  [Item Artwork Links Dialog](Item-Metadata#item-artwork-links-dialog).
 - Add an entry per type: pick the type, browse to the file.
 - Remove an entry to fall back to auto-discovery for that type.
 
@@ -119,7 +119,7 @@ gallery's selected entry.
 - **Modifier + middle-click** on an item tile cycles through the
   available artwork types for that item. Modifier defaults to `Shift`
   and is configurable globally (`artworkCycleModifier`, see
-  [Configuration Reference](Configuration-Reference.md#mouse)).
+  [Configuration Reference](Configuration-Reference#mouse)).
   Each cycle advances to the next type that has an image.
 - The gallery in the sidebar lets you click directly on a type tab to
   jump.
@@ -131,7 +131,7 @@ launching.
 ### Video tile in the gallery
 
 If the item has a preview video (auto-discovered in the collection's
-`videoDirectory` — see [Video Previews](Video-Previews.md)), the
+`videoDirectory` — see [Video Previews](Video-Previews)), the
 gallery includes a special **video tile** with a play-icon badge.
 Clicking it expands the video player in the sidebar. The video tile is
 always last in the gallery order.
@@ -198,7 +198,7 @@ Use it for the collection's logo / banner. Distinct from the
 **collection icon** (`collectionIcon`), which is the image painted on
 the *tile* of this collection when it's a subcollection of another.
 
-See [Themes & Appearance](Themes-and-Appearance.md#header-logo) for
+See [Themes & Appearance](Themes-and-Appearance#header-logo) for
 positioning details.
 
 ## Loading and caching
@@ -219,7 +219,7 @@ You'll see tiles materialize a fraction of a second after they enter
 view; that's the decode-on-demand pipeline.
 
 If artwork *never* shows up, check
-[Troubleshooting → artwork issues](Troubleshooting.md#artwork-issues).
+[Troubleshooting → artwork issues](Troubleshooting#artwork-issues).
 
 ## Recipes
 

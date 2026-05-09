@@ -9,7 +9,7 @@ combinations can be reassigned.
 > **Where to find this** — Settings Dialog → **General** tab →
 > **Keyboard Bindings**, **Gamepad Config**, **Mouse**. Underlying INI
 > keys live under `[General]` — see
-> [Configuration Reference](Configuration-Reference.md#keyboard-bindings).
+> [Configuration Reference](Configuration-Reference#keyboard-bindings).
 
 ## Keyboard
 
@@ -25,7 +25,7 @@ combinations can be reassigned.
 | `Page Up` | Alphabetic jump backward (previous starting letter) | `keyAlphabeticBack` |
 | `Page Down` | Alphabetic jump forward | `keyAlphabeticForward` |
 | `/` | Focus search bar | `keySearch` |
-| `I` | Show full-screen [item detail page](Item-Metadata.md#detail-page) | `keyItemDetails` |
+| `I` | Show full-screen [item detail page](Item-Metadata#detail-page) | `keyItemDetails` |
 
 ### View / layout
 
@@ -173,7 +173,7 @@ a "scroll-to-browse" experience.
 In a collection with `expandMode=true`, the *first* `Enter` or
 double-click does not launch — it shows a full-screen artwork preview.
 A second `Enter` / double-click launches; `Escape` cancels. See
-[Collections → expand mode](Collections.md#the-expand-mode-two-stage-launch).
+[Collections → expand mode](Collections#the-expand-mode-two-stage-launch).
 
 ## Context menus
 
@@ -186,17 +186,17 @@ you clicked:
 - **Properties** — toggle the sidebar
 - **Refresh** — soft-reload the collection
 - *(separator)*
-- **Edit custom fields…** — open the [Custom Fields Dialog](Item-Metadata.md#custom-fields)
+- **Edit custom fields…** — open the [Custom Fields Dialog](Item-Metadata#custom-fields)
 - **Set manual file…** — pick a manual / PDF / etc. for this item
 - **Clear manual override** — appears only if a manual is set
 - **Always launch with…** — appears only if the collection has more
-  than one launcher; opens the [Launcher Chooser](Launchers.md#multi-launcher-chooser)
+  than one launcher; opens the [Launcher Chooser](Launchers#multi-launcher-chooser)
 - **Clear launcher override** — appears only if a per-item override exists
 - *(separator)*
 - **Add to Playlist ▶** — submenu with each existing playlist + **New
   playlist…**
 - **Add to Favorites** *(or **Remove from Favorites**)* — toggles
-  membership in the built-in [Favorites](Playlists-and-Favorites.md#favorites)
+  membership in the built-in [Favorites](Playlists-and-Favorites#favorites)
 
 ### On a subcollection tile
 

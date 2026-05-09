@@ -10,7 +10,7 @@ how the **scope selector** propagates changes across collections, the
 duplicate / reparent / delete collections from the tree.
 
 For a flat list of every config key see
-[Configuration Reference](Configuration-Reference.md). Most field-level
+[Configuration Reference](Configuration-Reference). Most field-level
 descriptions repeat there; this page focuses on the *workflow*.
 
 ## Anatomy
@@ -64,17 +64,17 @@ the highlighted collection. Multi-select is not supported — use
 | Field | Notes |
 |-------|-------|
 | **Name** | Display name. Renaming updates references everywhere. |
-| **Type** | Free-form classification used by the [type filter](Search-Sort-Filter.md#type-filter). |
+| **Type** | Free-form classification used by the [type filter](Search-Sort-Filter#type-filter). |
 | **Parent Collection** | Dropdown of all candidate parents (excluding the current collection and its descendants). |
-| **Linked Parents** | Multi-select picker for [alias parents](Collections.md#linked-parents). |
+| **Linked Parents** | Multi-select picker for [alias parents](Collections#linked-parents). |
 
 ### Paths & Extensions
 
 | Field | Notes |
 |-------|-------|
 | **Media Directory** | Path browser. Empty = parent-only collection. |
-| **Artwork Directory** | Path browser. See [Artwork](Artwork.md). |
-| **Video Directory** | Path browser. See [Video Previews](Video-Previews.md). |
+| **Artwork Directory** | Path browser. See [Artwork](Artwork). |
+| **Video Directory** | Path browser. See [Video Previews](Video-Previews). |
 | **Manual Directory** | Path browser. Auto-discovered manuals show in the sidebar. |
 | **Placeholder Artwork** | File browser. Custom missing-art image. |
 | **Collection Icon** | File browser. Image used for this collection's tile when it's a subcollection. |
@@ -90,7 +90,7 @@ the highlighted collection. Multi-select is not supported — use
 
 ### Launcher
 
-See [Launchers](Launchers.md) for the full launcher model.
+See [Launchers](Launchers) for the full launcher model.
 
 | Section | Notes |
 |---------|-------|
@@ -103,7 +103,7 @@ See [Launchers](Launchers.md) for the full launcher model.
 
 | Section | Notes |
 |---------|-------|
-| **View Type** | `grid` / `list` / `coverflow` / `horizontal`. See [View Modes](View-Modes.md). |
+| **View Type** | `grid` / `list` / `coverflow` / `horizontal`. See [View Modes](View-Modes). |
 | **Grid sizing** | `gridWidth`, alternate grid widths for hidden sidebar, horizontal grid height. |
 | **Tile sizing** | `itemWidth`, `itemHeight`, `fontSize`, `cornerRadius`, spacing. |
 | **Alignment** | `left` / `center` / `right`. |
@@ -125,7 +125,7 @@ See [Launchers](Launchers.md) for the full launcher model.
 
 ### Sidebar
 
-See [Sidebar & Details Pane](Sidebar-and-Details-Pane.md).
+See [Sidebar & Details Pane](Sidebar-and-Details-Pane).
 
 Field groups:
 
@@ -186,7 +186,7 @@ collection. It groups:
 - **Runtime detection** — toggle.
 - **Launch history** — enabled, max entries.
 - **Attract mode** — enabled, idle timeout, autoscroll, advance
-  selection. See [Attract Mode](Attract-Mode.md).
+  selection. See [Attract Mode](Attract-Mode).
 - **Startup collection** — name of the collection opened on launch.
 
 Each section is a fold-down so the tab stays scannable.
@@ -195,7 +195,7 @@ Each section is a fold-down so the tab stays scannable.
 > Dialog control and must be edited in `kartend.cfg` by hand:
 > `hideSubcollectionTiles`, `listCollectionColumnWidth`,
 > `listArtworkColumnWidth`. See
-> [Configuration Reference](Configuration-Reference.md) for full
+> [Configuration Reference](Configuration-Reference) for full
 > descriptions.
 
 ## Scope selector
@@ -345,6 +345,6 @@ you don't want to propagate.
   `GeneralSettings`), serialize in the manager, add UI in the
   appropriate `settingsdialog*` file, classify into a category in
   `applysettingsdialog`, and update
-  [Configuration Reference](Configuration-Reference.md).
+  [Configuration Reference](Configuration-Reference).
 - Save-button pulse animation: `SettingsDialog::onUnsavedChanges` and
   the `QGraphicsDropShadowEffect` it drives.

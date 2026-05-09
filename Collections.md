@@ -7,7 +7,7 @@ share children with other collections (alias parents), and can be tagged
 by free-form *type* for filter-based grouping.
 
 If you've never built one, start with the
-[Getting Started](Getting-Started.md) walkthrough. This page is the
+[Getting Started](Getting-Started) walkthrough. This page is the
 "everything else there is to know" reference.
 
 ## Anatomy of a collection
@@ -15,12 +15,12 @@ If you've never built one, start with the
 | Field | Required | Notes |
 |-------|----------|-------|
 | **Name** | yes | Display label and the INI section header. Renaming updates references. |
-| **Type** | no | Free-form tag (e.g. `Games`, `Movies`, `PDFs`). Used by the [collection-type filter](Search-Sort-Filter.md#type-filter). |
+| **Type** | no | Free-form tag (e.g. `Games`, `Movies`, `PDFs`). Used by the [collection-type filter](Search-Sort-Filter#type-filter). |
 | **Media Directory** | yes (or be a parent only) | Folder of items. Supports `~`. |
-| **Artwork Directory** | no | Folder of cover images matched by base filename. See [Artwork](Artwork.md). |
-| **Video Directory** | no | Folder of preview videos for the sidebar. See [Video Previews](Video-Previews.md). |
-| **Manual Directory** | no | Folder of manuals / docs for items. See [Item Metadata](Item-Metadata.md#manual-files). |
-| **Launcher Path** | yes (unless parent only) | Executable that opens an item. See [Launchers](Launchers.md). |
+| **Artwork Directory** | no | Folder of cover images matched by base filename. See [Artwork](Artwork). |
+| **Video Directory** | no | Folder of preview videos for the sidebar. See [Video Previews](Video-Previews). |
+| **Manual Directory** | no | Folder of manuals / docs for items. See [Item Metadata](Item-Metadata#manual-files). |
+| **Launcher Path** | yes (unless parent only) | Executable that opens an item. See [Launchers](Launchers). |
 | **Extensions** | no | Comma-separated allow-list. Empty = accept any file. |
 | **Parent Collection** | no | Makes this collection a subcollection. |
 | **Linked Parents** | no | Additional alias parents. See below. |
@@ -155,7 +155,7 @@ Pair with **Hide Subcollection Tiles** (`hideSubcollectionTiles=true`)
 to flatten the view further — type filter + hide-subs makes Kartend
 behave like a flat library of media items, ignoring the tree.
 
-See [Search, Sort & Filter](Search-Sort-Filter.md#type-filter) for
+See [Search, Sort & Filter](Search-Sort-Filter#type-filter) for
 filter mechanics.
 
 ## Folder browsing (treating subfolders as collections)
@@ -262,11 +262,11 @@ Every collection key, grouped by purpose:
 | `headerLogoPosition` | enum | `topleft` | `topleft` / `topcenter` / `topright`. |
 
 The remaining keys (appearance, sidebar styling, colors, list view) are
-covered in [Themes & Appearance](Themes-and-Appearance.md),
-[Sidebar & Details Pane](Sidebar-and-Details-Pane.md), and
-[View Modes](View-Modes.md).
+covered in [Themes & Appearance](Themes-and-Appearance),
+[Sidebar & Details Pane](Sidebar-and-Details-Pane), and
+[View Modes](View-Modes).
 
-For the master list see [Configuration Reference](Configuration-Reference.md).
+For the master list see [Configuration Reference](Configuration-Reference).
 
 ## For developers
 
@@ -285,4 +285,4 @@ For the master list see [Configuration Reference](Configuration-Reference.md).
   `collectionutils.h` to follow the runtime-only field that drives them.
 - Playlists are also synthesized as virtual collections (with
   `isPlaylist=true`); see
-  [Playlists & Favorites](Playlists-and-Favorites.md) for the schema.
+  [Playlists & Favorites](Playlists-and-Favorites) for the schema.

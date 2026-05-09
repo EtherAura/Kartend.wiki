@@ -13,7 +13,7 @@ or sync the media separately if you're moving everything.
 
 > **Where to find this** — File menu → **Import .kart Package…** /
 > **Export Collection…**. Headless: `kartend --import-kart` /
-> `--export-kart` (see [CLI Reference](CLI-Reference.md)).
+> `--export-kart` (see [CLI Reference](CLI-Reference)).
 
 ## What's inside a `.kart` package
 
@@ -269,11 +269,11 @@ A future plain-text export format is a wishlist item.
 
 ## Where to next
 
-- [CLI Reference](CLI-Reference.md) — full headless command list
-- [Configuration Reference](Configuration-Reference.md) — what's in
+- [CLI Reference](CLI-Reference) — full headless command list
+- [Configuration Reference](Configuration-Reference) — what's in
   the INI portion of a `.kart`
-- [File Locations](File-Locations.md) — where the source data lives
-- [Playlists & Favorites](Playlists-and-Favorites.md) — playlists
+- [File Locations](File-Locations) — where the source data lives
+- [Playlists & Favorites](Playlists-and-Favorites) — playlists
   have their own export (M3U / JSON), separate from `.kart` packages
 
 ## For developers

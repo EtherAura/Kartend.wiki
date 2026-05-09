@@ -70,7 +70,7 @@ appears whenever search needs more than a frame to settle.
 
 A single global sort mode applies to all collections (lives in
 `[General]`). Switch it via the **Sort** menu — see
-[Toolbar & Menus → Sort](Toolbar-and-Menus.md#sort).
+[Toolbar & Menus → Sort](Toolbar-and-Menus#sort).
 
 | Mode | INI value | What it sorts by |
 |------|-----------|------------------|

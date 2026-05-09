@@ -84,7 +84,7 @@ Attract resumes after `attractModeIdleTimeoutSec` of new idleness.
 
 ## Suspension during a launch
 
-When [runtime detection](Splash-and-Now-Playing.md#runtime-detection)
+When [runtime detection](Splash-and-Now-Playing#runtime-detection)
 is on, attract is **suspended** while a launched item is running. This
 prevents Kartend from autoscrolling unseen behind a fullscreen
 launched app.
@@ -137,7 +137,7 @@ runtimeDetectionEnabled=true
 
 After 30 s idle, the grid slowly scrolls while a random item is
 highlighted every 5 s. When someone presses anything, attract stops
-instantly. Pair with [fullscreen + chromeless toolbar](Toolbar-and-Menus.md#minimal-kiosk-hide-everything-chrome).
+instantly. Pair with [fullscreen + chromeless toolbar](Toolbar-and-Menus#minimal-kiosk-hide-everything-chrome).
 
 ### Subtle "still here" indicator
 
@@ -194,12 +194,12 @@ keys keep their values, so the configuration is preserved.
 
 ## Where to next
 
-- [Splash & Now Playing](Splash-and-Now-Playing.md) — runtime
+- [Splash & Now Playing](Splash-and-Now-Playing) — runtime
   detection (controls attract suspension)
-- [Toolbar & Menus → Minimal kiosk recipe](Toolbar-and-Menus.md#minimal-kiosk-hide-everything-chrome)
-- [Themes & Appearance](Themes-and-Appearance.md) — composing with
+- [Toolbar & Menus → Minimal kiosk recipe](Toolbar-and-Menus#minimal-kiosk-hide-everything-chrome)
+- [Themes & Appearance](Themes-and-Appearance) — composing with
   background video and parallax for "showroom" displays
-- [View Modes → Cover Flow](View-Modes.md#cover-flow-view) — Cover
+- [View Modes → Cover Flow](View-Modes#cover-flow-view) — Cover
   Flow + attract = automatic slideshow
 
 ## For developers

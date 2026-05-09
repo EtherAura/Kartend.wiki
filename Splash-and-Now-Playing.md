@@ -62,7 +62,7 @@ Default disabled. When enabled, plays once on every launch.
 | Plays once | Per-launch; does not loop |
 | Skippable | Any keypress, mouse click, or gamepad input dismisses |
 | Audio | Unmuted (uses system volume; **not** the `previewVideoVolume` slider) |
-| Format support | Same Qt Multimedia / GStreamer codec list as [Video Previews](Video-Previews.md) |
+| Format support | Same Qt Multimedia / GStreamer codec list as [Video Previews](Video-Previews) |
 
 The startup video is **separate** from any per-collection background
 video (`backgroundVideo`) — those are persistent looping wallpapers,
@@ -113,7 +113,7 @@ them; the grid stays interactive while the launched app runs.
 |--------|--------|
 | Now Playing overlay | Renders while child process is alive |
 | Time-played tracking | `launch_history.duration_seconds` is populated, sidebar shows accurate play times |
-| Attract mode suspension | [Attract](Attract-Mode.md) won't scroll behind a launched window |
+| Attract mode suspension | [Attract](Attract-Mode) won't scroll behind a launched window |
 | Process-aware quit | Kartend can detect crashed launches and surface error dialogs |
 
 ### What runtime detection costs
@@ -214,11 +214,11 @@ launched app is in front).
 
 ## Where to next
 
-- [Attract Mode](Attract-Mode.md) — the idle-screensaver layer that
+- [Attract Mode](Attract-Mode) — the idle-screensaver layer that
   composes with these overlays
-- [History & Statistics](History-and-Statistics.md) — what runtime
+- [History & Statistics](History-and-Statistics) — what runtime
   detection enables in the data layer
-- [Themes & Appearance](Themes-and-Appearance.md) — for *persistent*
+- [Themes & Appearance](Themes-and-Appearance) — for *persistent*
   background video (different from startup video)
 
 ## For developers

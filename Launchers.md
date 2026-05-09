@@ -30,11 +30,11 @@ When you trigger a launch, Kartend:
    item file.
 3. Spawns the process with `QProcess`. By default Kartend detaches and
    forgets it; with **Runtime Detection** enabled (see
-   [Splash & Now Playing](Splash-and-Now-Playing.md#runtime-detection))
+   [Splash & Now Playing](Splash-and-Now-Playing#runtime-detection))
    Kartend tracks the child's lifetime instead.
 4. Records the launch in the database (per-item `play_count` increments,
    `last_played` timestamp, optional history row). See
-   [History & Statistics](History-and-Statistics.md).
+   [History & Statistics](History-and-Statistics).
 
 ### Argument list, not shell command
 
@@ -353,7 +353,7 @@ launchParameters=--fullscreen --verbose
   path/core/params from a launcher entry.
 - libretro detection: `LauncherUtils::usesLibretroCore(path)`.
 - Per-item override storage: `item_metadata.launcher_index` in SQLite
-  (see [Item Metadata](Item-Metadata.md#for-developers)).
+  (see [Item Metadata](Item-Metadata#for-developers)).
 - TOCTOU re-validation: `LaunchManager::launchItem()` calls
   `validateLaunchPath()` twice — once at queue time, once immediately
   before `QProcess::start`.
@@ -364,4 +364,4 @@ launchParameters=--fullscreen --verbose
   [src/utils/collectionutils.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/collectionutils.h),
   add UI in `launchereditordialog`, propagate through serialization in
   `settingsmanager`, and update
-  [Configuration Reference](Configuration-Reference.md).
+  [Configuration Reference](Configuration-Reference).

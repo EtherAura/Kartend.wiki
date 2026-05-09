@@ -96,7 +96,7 @@ the sides still render with artwork.
 | Volume | Same global slider as sidebar |
 
 Cover Flow auto-hides the sidebar entirely (see
-[View Modes → Cover Flow](View-Modes.md#cover-flow-view)) so the
+[View Modes → Cover Flow](View-Modes#cover-flow-view)) so the
 carousel takes the full viewport.
 
 ## Toggling video preview from a tile
@@ -112,7 +112,7 @@ or hidden:
 Modifier + middle-click cycles artwork types instead — the modifier is
 what differentiates "toggle video" from "cycle artwork". Modifier
 defaults to `Shift` and is set by `artworkCycleModifier` (see
-[Configuration Reference](Configuration-Reference.md#mouse)).
+[Configuration Reference](Configuration-Reference#mouse)).
 
 ## Still thumbnails for video tiles
 
@@ -201,16 +201,16 @@ videoDirectory=~/games/snes/_videos
 | Cover Flow shows artwork instead of video | The selected item doesn't have a matching video | Cover Flow falls back to artwork; this is expected. Drop a matching video file in `videoDirectory`. |
 
 For systematic playback issues see
-[Troubleshooting → Video previews don't play](Troubleshooting.md).
+[Troubleshooting → Video previews don't play](Troubleshooting).
 
 ## Where to next
 
-- [Artwork](Artwork.md) — how the artwork gallery + video tile compose
-- [View Modes → Cover Flow](View-Modes.md#cover-flow-view) — where
+- [Artwork](Artwork) — how the artwork gallery + video tile compose
+- [View Modes → Cover Flow](View-Modes#cover-flow-view) — where
   videos take the full viewport
-- [Sidebar & Details Pane](Sidebar-and-Details-Pane.md) — where the
+- [Sidebar & Details Pane](Sidebar-and-Details-Pane) — where the
   embedded player lives
-- [Splash & Now Playing](Splash-and-Now-Playing.md) — startup video
+- [Splash & Now Playing](Splash-and-Now-Playing) — startup video
   is a separate, single-shot mechanism
 
 ## For developers

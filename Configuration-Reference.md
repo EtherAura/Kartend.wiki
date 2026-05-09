@@ -5,7 +5,7 @@ covers the same surface; this page is for hand-editing, scripting,
 diff-tracking dotfiles, or just orientation.
 
 The configuration file lives at `~/.config/kartend/kartend.cfg` (see
-[File Locations](File-Locations.md)). Format is standard INI:
+[File Locations](File-Locations)). Format is standard INI:
 
 - `[General]` — global settings.
 - `[Collection Name]` — one section per top-level collection.
@@ -20,7 +20,7 @@ Settings Dialog are saved immediately.
 > use `~` or absolute paths.
 
 > **Config-only keys** — most keys on this page have a matching
-> control in the [Settings Dialog](Settings-Dialog.md), but a handful
+> control in the [Settings Dialog](Settings-Dialog), but a handful
 > are intentionally hand-edit only. They're flagged inline below
 > with **(config-only)**. To change them, edit `kartend.cfg`
 > directly and restart Kartend. Today: `hideSubcollectionTiles`,
@@ -90,7 +90,7 @@ key-capture widget so you don't need to look these up.
 | `keyJumpLast` | `Qt::Key_End` | Jump to last item. |
 | `keyItemDetails` | `Qt::Key_I` | Open the full-screen detail page. |
 
-See [Input & Controls](Input-and-Controls.md#keyboard) for the user-
+See [Input & Controls](Input-and-Controls#keyboard) for the user-
 facing names and rebinding workflow.
 
 ### Gamepad
@@ -196,7 +196,7 @@ visibility keys default to `true`; text overrides default to empty
 
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
-| `runtimeDetectionEnabled` | bool | `false` | Track when launched items run; show **Now Playing** overlay. See [Splash & Now Playing](Splash-and-Now-Playing.md). |
+| `runtimeDetectionEnabled` | bool | `false` | Track when launched items run; show **Now Playing** overlay. See [Splash & Now Playing](Splash-and-Now-Playing). |
 | `historyEnabled` | bool | `true` | Record launch history. |
 | `historyMaxEntries` | int | `500` | Soft cap on history rows. `≤ 0` = unlimited. |
 
@@ -204,7 +204,7 @@ visibility keys default to `true`; text overrides default to empty
 
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
-| `attractModeEnabled` | bool | `false` | Master toggle. See [Attract Mode](Attract-Mode.md). |
+| `attractModeEnabled` | bool | `false` | Master toggle. See [Attract Mode](Attract-Mode). |
 | `attractModeIdleTimeoutSec` | int | `120` | Seconds of inactivity before attract starts. |
 | `attractModeAutoScrollEnabled` | bool | `true` | Smoothly scroll the viewport during attract. |
 | `attractModeScrollSpeed` | float | `1.0` | Pixels-per-tick scroll speed (0.1–10). |
@@ -234,7 +234,7 @@ display name; renaming a collection rewrites the section header.
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
 | `name` | string | section header | Display name. |
-| `type` | string | empty | Free-form classification. Used by the [type filter](Search-Sort-Filter.md#type-filter). |
+| `type` | string | empty | Free-form classification. Used by the [type filter](Search-Sort-Filter#type-filter). |
 | `mediaDirectory` | path | empty | Folder of items. Empty = parent-only. |
 | `artworkDirectory` | path | empty | Folder of cover images. |
 | `videoDirectory` | path | empty | Folder of preview videos. |
@@ -248,12 +248,12 @@ display name; renaming a collection rewrites the section header.
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
 | `parentCollectionIndex` | int | `-1` | Index of primary parent. -1 = root. |
-| `additionalParentNames` | csv | empty | Linked-parent names. See [Collections → Linked Parents](Collections.md#linked-parents). |
+| `additionalParentNames` | csv | empty | Linked-parent names. See [Collections → Linked Parents](Collections#linked-parents). |
 | `isSubcollection` | bool | derived | Auto-set from parent. |
 
 ### Launcher
 
-See [Launchers](Launchers.md) for the complete model.
+See [Launchers](Launchers) for the complete model.
 
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
@@ -343,7 +343,7 @@ See [Launchers](Launchers.md) for the complete model.
 
 ### Sidebar (per-collection styling)
 
-See [Sidebar & Details Pane](Sidebar-and-Details-Pane.md) for behavior.
+See [Sidebar & Details Pane](Sidebar-and-Details-Pane) for behavior.
 
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
@@ -375,7 +375,7 @@ See [Sidebar & Details Pane](Sidebar-and-Details-Pane.md) for behavior.
 |-----|------|---------|-------------|
 | `customFontFamily` | string | empty | Per-collection font family override. |
 | `expandMode` | bool | `false` | Two-stage activation (preview, then launch). |
-| `customArtworkTypes` | csv | empty | Free-form custom artwork-type ids. See [Artwork](Artwork.md). |
+| `customArtworkTypes` | csv | empty | Free-form custom artwork-type ids. See [Artwork](Artwork). |
 
 ### Runtime-only fields (not normally written)
 
@@ -434,12 +434,12 @@ hideMissingArtwork=true
 
 ## Where to next
 
-- [Settings Dialog](Settings-Dialog.md) — the GUI equivalent of this
+- [Settings Dialog](Settings-Dialog) — the GUI equivalent of this
   reference, with field-by-field tour
-- [Apply Settings](Settings-Dialog.md#apply-settings) — propagate keys
+- [Apply Settings](Settings-Dialog#apply-settings) — propagate keys
   across multiple collections
-- [File Locations](File-Locations.md) — where this config file lives
-- [Backup & Sharing](Backup-and-Sharing.md) — `.kart` packages bundle a
+- [File Locations](File-Locations) — where this config file lives
+- [Backup & Sharing](Backup-and-Sharing) — `.kart` packages bundle a
   collection's config + metadata for transfer
 
 ## For developers

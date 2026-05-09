@@ -8,7 +8,7 @@ artwork links, launcher overrides).
 This page covers everything you can attach to an individual item and
 the dialogs / context menus that put it there. The matching
 right-click menu reference is in
-[Input & Controls → Context menus](Input-and-Controls.md#context-menus).
+[Input & Controls → Context menus](Input-and-Controls#context-menus).
 
 > **Where to find this** — Right-click on any item. The Settings
 > Dialog has no direct per-item editor; everything per-item lives in
@@ -19,17 +19,17 @@ right-click menu reference is in
 | Source | Where | Notes |
 |--------|-------|-------|
 | Filename, size, mtime | Filesystem | Auto-discovered on scan. |
-| Display name | Computed | After title-pattern cleanup ([title patterns](Search-Sort-Filter.md#title-pattern-exclusion)). |
+| Display name | Computed | After title-pattern cleanup ([title patterns](Search-Sort-Filter#title-pattern-exclusion)). |
 | Play count | Database (`items.play_count`) | Incremented on every launch. |
 | Last played | Database (`items.last_played`) | Timestamp. |
-| Time played | Database (`launch_history.duration_seconds`) | Sum across history rows. Only populated if [runtime detection](Splash-and-Now-Playing.md#runtime-detection) is on. |
+| Time played | Database (`launch_history.duration_seconds`) | Sum across history rows. Only populated if [runtime detection](Splash-and-Now-Playing#runtime-detection) is on. |
 | Custom fields | Database (`item_metadata`) | User-defined key-value pairs. |
 | Manual file path | Database (`item_metadata.manual_path`) | Per-item link to a PDF / EPUB / etc. |
 | Launcher override | Database (`item_metadata.launcher_index`) | Per-item launcher choice. |
 | Artwork links | Database (`item_artwork`) | Per-type, per-item manual artwork file. |
 
 Per-item state lives in `~/.local/share/kartend/kartend.db` (see
-[File Locations](File-Locations.md#database)). Survives collection
+[File Locations](File-Locations#database)). Survives collection
 rename and rescans, keyed by `(collection_uuid, source_path)`.
 
 ## Custom fields
@@ -155,14 +155,14 @@ whatever auto-discovery would have found for that type.
 Stored in the `item_artwork` table:
 `(collection_uuid, source_path, artwork_type, artwork_file)`.
 
-See [Artwork → Manual per-item links](Artwork.md#manual-per-item-links)
+See [Artwork → Manual per-item links](Artwork#manual-per-item-links)
 for the conceptual model.
 
 ## Per-item launcher override
 
 If a collection has more than one launcher (primary + additional),
 right-click → **Always launch with…** opens the
-[Launcher Chooser Dialog](Launchers.md#launcher-chooser-dialog) with
+[Launcher Chooser Dialog](Launchers#launcher-chooser-dialog) with
 the current default pre-selected. Picking a launcher creates an
 override stored against this item.
 
@@ -254,11 +254,11 @@ auto-discovered cover.
 
 ## Where to next
 
-- [Artwork](Artwork.md) — auto-discovery rules, types, gallery
-- [Launchers](Launchers.md) — multi-launcher and overrides
-- [History & Statistics](History-and-Statistics.md) — play count,
+- [Artwork](Artwork) — auto-discovery rules, types, gallery
+- [Launchers](Launchers) — multi-launcher and overrides
+- [History & Statistics](History-and-Statistics) — play count,
   last played, time played
-- [Sidebar & Details Pane](Sidebar-and-Details-Pane.md) — where this
+- [Sidebar & Details Pane](Sidebar-and-Details-Pane) — where this
   metadata is rendered
 
 ## For developers

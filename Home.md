@@ -5,78 +5,78 @@ organizing and launching multimedia collections (games, movies, music,
 documents, anything you can hand to a launcher).
 
 If you just want to get something on screen, jump straight to
-[Getting Started](Getting-Started.md). If you've already built a library
+[Getting Started](Getting-Started). If you've already built a library
 and want to dig into a feature, the index below is grouped by purpose.
 
 ## Index
 
 ### Start here
 
-- **[Getting Started](Getting-Started.md)** — first launch, your first
+- **[Getting Started](Getting-Started)** — first launch, your first
   collection, browsing and launching items
-- **[Collections](Collections.md)** — naming, hierarchies, parents and
+- **[Collections](Collections)** — naming, hierarchies, parents and
   alias parents, type metadata, reparenting, duplication, deletion
 
 ### Browsing & navigating
 
-- **[View Modes](View-Modes.md)** — Grid, List, Cover Flow, Horizontal —
+- **[View Modes](View-Modes)** — Grid, List, Cover Flow, Horizontal —
   what each one does and the settings that affect it
-- **[Search, Sort & Filter](Search-Sort-Filter.md)** — search bar,
+- **[Search, Sort & Filter](Search-Sort-Filter)** — search bar,
   search modes, sort menu, type filter, regex title cleanup, hide-missing
-- **[Input & Controls](Input-and-Controls.md)** — keyboard, mouse, gamepad;
+- **[Input & Controls](Input-and-Controls)** — keyboard, mouse, gamepad;
   full shortcut reference; rebinding
 
 ### Items & launching
 
-- **[Launchers](Launchers.md)** — primary launcher, additional launchers,
+- **[Launchers](Launchers)** — primary launcher, additional launchers,
   reusable presets, RetroArch / libretro, archive extraction, per-item
   override
-- **[Artwork](Artwork.md)** — auto-discovery, custom artwork types,
+- **[Artwork](Artwork)** — auto-discovery, custom artwork types,
   manual links, sidebar gallery, artwork cycling, placeholder tiles,
   subfolder generator
-- **[Video Previews](Video-Previews.md)** — sidebar video, video-first
+- **[Video Previews](Video-Previews)** — sidebar video, video-first
   Cover Flow, supported formats, volume
-- **[Item Metadata](Item-Metadata.md)** — custom user-defined fields,
+- **[Item Metadata](Item-Metadata)** — custom user-defined fields,
   manual file links (PDFs, manuals), per-item launcher override,
   detail page
 
 ### Organizing your library
 
-- **[Playlists & Favorites](Playlists-and-Favorites.md)** — built-in
+- **[Playlists & Favorites](Playlists-and-Favorites)** — built-in
   Favorites, custom playlists, M3U / JSON import-export
-- **[History & Statistics](History-and-Statistics.md)** — launch history,
+- **[History & Statistics](History-and-Statistics)** — launch history,
   per-item play counts, Statistics dialog, runtime detection
 
 ### Look & feel
 
-- **[Themes & Appearance](Themes-and-Appearance.md)** — backgrounds
+- **[Themes & Appearance](Themes-and-Appearance)** — backgrounds
   (color / image / video), vignette, parallax, backdrop blur, fonts,
   text zoom, title tints
-- **[Sidebar & Details Pane](Sidebar-and-Details-Pane.md)** — Item /
+- **[Sidebar & Details Pane](Sidebar-and-Details-Pane)** — Item /
   Collection / File tabs, Overlay vs Expand, position, styling
-- **[Splash Screens & Now Playing](Splash-and-Now-Playing.md)** — startup
+- **[Splash Screens & Now Playing](Splash-and-Now-Playing)** — startup
   video, boot splash, resume-focus splash, the Now Playing overlay
 
 ### Special modes
 
-- **[Attract Mode](Attract-Mode.md)** — idle screensaver-style behavior:
+- **[Attract Mode](Attract-Mode)** — idle screensaver-style behavior:
   autoscroll, advance selection, suspension during launch
-- **[Backup & Sharing](Backup-and-Sharing.md)** — `.kart` package format,
+- **[Backup & Sharing](Backup-and-Sharing)** — `.kart` package format,
   export, import, conflict policies, headless command-line workflow
 
 ### Reference
 
-- **[Settings Dialog](Settings-Dialog.md)** — anatomy of the dialog,
+- **[Settings Dialog](Settings-Dialog)** — anatomy of the dialog,
   scope selector, apply-to-selected, propagation rules, every tab
-- **[Toolbar & Menus](Toolbar-and-Menus.md)** — items-page toolbar,
+- **[Toolbar & Menus](Toolbar-and-Menus)** — items-page toolbar,
   hamburger fallback, full menu reference, customization
-- **[Configuration Reference](Configuration-Reference.md)** — every INI
+- **[Configuration Reference](Configuration-Reference)** — every INI
   key, type, default, description (per-collection and `[General]`)
-- **[CLI Reference](CLI-Reference.md)** — all command-line flags
-- **[File Locations](File-Locations.md)** — config, database, cache
-- **[Logging & Diagnostics](Logging-and-Diagnostics.md)** — environment
+- **[CLI Reference](CLI-Reference)** — all command-line flags
+- **[File Locations](File-Locations)** — config, database, cache
+- **[Logging & Diagnostics](Logging-and-Diagnostics)** — environment
   variables, `kartend.*` logging categories, useful invocations
-- **[Troubleshooting](Troubleshooting.md)** — fixes for common issues
+- **[Troubleshooting](Troubleshooting)** — fixes for common issues
 
 ## Building, contributing, internals
 

@@ -23,7 +23,7 @@ Play counts and last-played still record. Time played is `0`.
 
 With runtime detection on, Kartend tracks the child process via
 `QProcess`, so `launch_history.duration_seconds` is the real wall-clock
-runtime. See [Splash & Now Playing → Runtime detection](Splash-and-Now-Playing.md#runtime-detection)
+runtime. See [Splash & Now Playing → Runtime detection](Splash-and-Now-Playing#runtime-detection)
 for what that mode also turns on (the Now Playing overlay) and what it
 costs (Kartend stays focused on the launch instead of going to the
 background).
@@ -40,7 +40,7 @@ runtimeDetectionEnabled=false   ; track child process for time-played
 | Setting | Effect when on | Effect when off |
 |---------|----------------|-----------------|
 | `historyEnabled` | Each launch writes a `launch_history` row. Statistics dialog History tab is populated. | No history rows are written. Play count and last-played still update. |
-| `runtimeDetectionEnabled` | Kartend stays focused; tracks the child via `QProcess`; populates `duration_seconds`; renders the Now Playing overlay; suspends [attract mode](Attract-Mode.md). | Kartend launches items detached. No duration tracked; no overlay; attract mode keeps running. |
+| `runtimeDetectionEnabled` | Kartend stays focused; tracks the child via `QProcess`; populates `duration_seconds`; renders the Now Playing overlay; suspends [attract mode](Attract-Mode). | Kartend launches items detached. No duration tracked; no overlay; attract mode keeps running. |
 
 `historyMaxEntries` is a *soft* cap. After each insert, Kartend
 prunes rows older than the Nth most recent (oldest-first). The newest
@@ -180,7 +180,7 @@ will show "History is disabled" instead of rows.
 ### Move history to a different machine
 
 The launch_history table travels with `kartend.db`. Copy the database
-file (or use the [`.kart` export](Backup-and-Sharing.md) which doesn't
+file (or use the [`.kart` export](Backup-and-Sharing) which doesn't
 include it today, but a future option may).
 
 To merge history from two installations, you'd need to dump and import
@@ -230,12 +230,12 @@ need to compile out the relevant SQL (no runtime toggle today).
 
 ## Where to next
 
-- [Splash & Now Playing](Splash-and-Now-Playing.md) — runtime detection
+- [Splash & Now Playing](Splash-and-Now-Playing) — runtime detection
   and the Now Playing overlay
-- [Attract Mode](Attract-Mode.md) — the attract scroll suspends
+- [Attract Mode](Attract-Mode) — the attract scroll suspends
   during runs, so attract + runtime detection compose nicely
-- [Item Metadata](Item-Metadata.md) — sidebar's per-item stats display
-- [File Locations](File-Locations.md#database) — the SQLite file's path
+- [Item Metadata](Item-Metadata) — sidebar's per-item stats display
+- [File Locations](File-Locations#database) — the SQLite file's path
 
 ## For developers
 

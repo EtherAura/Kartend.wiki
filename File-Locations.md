@@ -27,7 +27,7 @@ INI format. Created on first save (not at first launch). Holds:
 - `[Parent > Child]` — subcollections, where `> ` is the literal
   hierarchy separator
 
-See [Configuration Reference](Configuration-Reference.md) for every
+See [Configuration Reference](Configuration-Reference) for every
 key.
 
 ### Backing up
@@ -92,7 +92,7 @@ sqlite3 ~/.local/share/kartend/kartend.db ".backup ~/backups/kartend-$(date +%F)
 ```
 
 `.kart` packages do **not** include the database (configuration only)
-— see [Backup & Sharing](Backup-and-Sharing.md). For a complete backup,
+— see [Backup & Sharing](Backup-and-Sharing). For a complete backup,
 copy both `kartend.cfg` and `kartend.db`.
 
 ### Querying directly
@@ -108,7 +108,7 @@ ORDER BY items DESC;
 ```
 
 Useful for ad-hoc reports the Statistics dialog doesn't cover. See
-[History & Statistics → Quick recipes](History-and-Statistics.md#quick-recipes)
+[History & Statistics → Quick recipes](History-and-Statistics#quick-recipes)
 for more SQL recipes.
 
 ### Resetting the database
@@ -183,8 +183,8 @@ are:
 - `mediaDirectory` — wherever you keep your files (`~/Videos`,
   `~/Documents/Reports`, `/mnt/nas/movies`, etc.)
 - `artworkDirectory` — alongside or separate from media
-- `videoDirectory` — for [video previews](Video-Previews.md)
-- `manualDirectory` — for [per-item manuals](Item-Metadata.md#manual-files)
+- `videoDirectory` — for [video previews](Video-Previews)
+- `manualDirectory` — for [per-item manuals](Item-Metadata#manual-files)
 - `placeholderArtwork`, `collectionIcon`, `headerLogoImage` — single
   asset paths
 - `backgroundImage`, `backgroundVideo` — single asset paths
@@ -205,7 +205,7 @@ capture:
 kartend 2>&1 | tee ~/kartend.log
 ```
 
-For debug output, see [Logging & Diagnostics](Logging-and-Diagnostics.md)
+For debug output, see [Logging & Diagnostics](Logging-and-Diagnostics)
 — enable categories with `KARTEND_LOG_RULES` or `QT_LOGGING_RULES`.
 
 Crash dumps (where the system collects them, e.g. `systemd-coredump`
@@ -270,13 +270,13 @@ manifest if your library lives elsewhere.
 
 ## Where to next
 
-- [Configuration Reference](Configuration-Reference.md) — keys and
+- [Configuration Reference](Configuration-Reference) — keys and
   defaults inside `kartend.cfg`
-- [Backup & Sharing](Backup-and-Sharing.md) — `.kart` package format
+- [Backup & Sharing](Backup-and-Sharing) — `.kart` package format
   for portable transfers
-- [History & Statistics](History-and-Statistics.md) — what's in the
+- [History & Statistics](History-and-Statistics) — what's in the
   database
-- [Troubleshooting](Troubleshooting.md) — recovery paths for common
+- [Troubleshooting](Troubleshooting) — recovery paths for common
   data issues
 
 ## For developers

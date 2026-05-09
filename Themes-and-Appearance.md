@@ -6,12 +6,12 @@ covers the visual surface: backgrounds (solid / image / video),
 vignette, parallax, blur, fonts, text zoom, title tints, and the
 header logo overlay.
 
-For sidebar-specific styling see [Sidebar & Details Pane](Sidebar-and-Details-Pane.md).
-For per-tile / per-item-grid layout see [View Modes](View-Modes.md).
+For sidebar-specific styling see [Sidebar & Details Pane](Sidebar-and-Details-Pane).
+For per-tile / per-item-grid layout see [View Modes](View-Modes).
 
 > **Where to find this** — Settings Dialog → **Colors** and **Text &
 > Fonts** tabs (per-collection), **General** tab (global). All keys
-> documented in [Configuration Reference](Configuration-Reference.md).
+> documented in [Configuration Reference](Configuration-Reference).
 
 ## Color palette
 
@@ -173,7 +173,7 @@ tools collection without restart.
 
 ### Sidebar
 
-See [Sidebar typography](Sidebar-and-Details-Pane.md#typography) —
+See [Sidebar typography](Sidebar-and-Details-Pane#typography) —
 overrides global / per-collection fonts for the sidebar specifically.
 
 ### Text zoom
@@ -193,7 +193,7 @@ is 50%–300%. Persisted across sessions.
 ## Splash & startup video
 
 Splash overlays sit at the boundary between "appearance" and
-"behavior." See [Splash & Now Playing](Splash-and-Now-Playing.md) for
+"behavior." See [Splash & Now Playing](Splash-and-Now-Playing) for
 the full surface — short version:
 
 | Splash | Toggle | Notes |
@@ -279,12 +279,12 @@ the tools grid uses JetBrains Mono.
 
 ## Where to next
 
-- [Sidebar & Details Pane](Sidebar-and-Details-Pane.md) — sidebar-specific
+- [Sidebar & Details Pane](Sidebar-and-Details-Pane) — sidebar-specific
   styling
-- [View Modes](View-Modes.md) — tile sizing and grid layout
-- [Splash & Now Playing](Splash-and-Now-Playing.md) — startup video
+- [View Modes](View-Modes) — tile sizing and grid layout
+- [Splash & Now Playing](Splash-and-Now-Playing) — startup video
   and splash overlays
-- [Configuration Reference](Configuration-Reference.md#background--visual-effects)
+- [Configuration Reference](Configuration-Reference#background--visual-effects)
   — every appearance INI key
 
 ## For developers

@@ -20,11 +20,11 @@ left to right:
 | **Collection title** | Bold label of the active collection. Updates as you navigate. |
 | **Subfolder path** | Italic label, shown only when navigating inside a virtual subfolder. |
 | **Item position** | Right-aligned counter, e.g. `42 / 1000`. Shows the current selection's position in the filtered list. |
-| **View Mode** dropdown | Switches between Grid / List / Cover Flow / Horizontal. See [View Modes](View-Modes.md). |
-| **Detail Page** (`ℹ`) | Opens the [item detail page](Item-Metadata.md#detail-page) for the selected item. |
+| **View Mode** dropdown | Switches between Grid / List / Cover Flow / Horizontal. See [View Modes](View-Modes). |
+| **Detail Page** (`ℹ`) | Opens the [item detail page](Item-Metadata#detail-page) for the selected item. |
 | **Filter** dropdown | Opens a popup with: type filter, hide-subcollections toggle, title-pattern editor. |
 | **Preview Volume** slider | Global volume for sidebar and overlay video previews (`previewVideoVolume`). |
-| **Search Mode** action | Embedded inside the search bar — toggles between Name and All search. See [Search, Sort & Filter](Search-Sort-Filter.md#search-modes). |
+| **Search Mode** action | Embedded inside the search bar — toggles between Name and All search. See [Search, Sort & Filter](Search-Sort-Filter#search-modes). |
 | **Search bar** | Filter items by name (case-insensitive substring). `/` focuses. |
 
 All controls except the search bar have **focus policy NoFocus** — they
@@ -92,7 +92,7 @@ Menus, in order:
 | **Most Launched ▶** | (submenu) | Top 10 items by play count. Click to launch directly. |
 | **Open Random Item** | `Ctrl+Shift+R` | Pick and launch a random item from the current collection. |
 | (separator) |
-| **Import .kart Package…** | | Opens file picker → import a `.kart` backup. See [Backup & Sharing](Backup-and-Sharing.md). |
+| **Import .kart Package…** | | Opens file picker → import a `.kart` backup. See [Backup & Sharing](Backup-and-Sharing). |
 | **Export Collection…** | | Opens file picker → export the active collection as `.kart`. |
 | (separator) |
 | **Exit** | `Ctrl+Q` | Quit. |
@@ -106,7 +106,7 @@ Menus, in order:
 | **Show Details Pane** | `F9` (checkable) | Persistent toggle for the sidebar (per-collection). |
 | (separator) |
 | **Layout ▶** | (submenu) | Choose Grid / List / Cover Flow / Horizontal. Mirrors `Ctrl+1..4`. |
-| **Details Pane Orientation ▶** | (submenu) | Right / Left / Top / Bottom. See [Sidebar & Details Pane](Sidebar-and-Details-Pane.md). |
+| **Details Pane Orientation ▶** | (submenu) | Right / Left / Top / Bottom. See [Sidebar & Details Pane](Sidebar-and-Details-Pane). |
 | **Fullscreen** | `F11` | Toggle fullscreen (persistent). Added dynamically; some platforms expose a window-manager equivalent. |
 
 ### Sort
@@ -132,14 +132,14 @@ All sort options are checkable radio entries — exactly one is active.
 
 | Item | Shortcut | Effect |
 |------|----------|--------|
-| **Settings…** | `Ctrl+,` | Open the [Settings Dialog](Settings-Dialog.md). |
+| **Settings…** | `Ctrl+,` | Open the [Settings Dialog](Settings-Dialog). |
 
 ### Help
 
 | Item | Shortcut | Effect |
 |------|----------|--------|
 | **Keyboard Shortcuts** | `F1` | Open the in-app shortcuts reference dialog. |
-| **Statistics** | | Open the [Statistics Dialog](History-and-Statistics.md). |
+| **Statistics** | | Open the [Statistics Dialog](History-and-Statistics). |
 | (separator) |
 | **About** | | App info dialog (name, version, license). |
 | **About Qt** | | Standard Qt info dialog. |
@@ -187,7 +187,7 @@ attractModeIdleTimeoutSec=60
 ```
 
 The hamburger floating button gives you a way back. Combine with
-[attract mode](Attract-Mode.md) for a kiosk display.
+[attract mode](Attract-Mode) for a kiosk display.
 
 ### Streamlined toolbar: search and one view button only
 
@@ -228,13 +228,13 @@ overrides change the *label*, not the icon.
 
 ## Where to next
 
-- [Settings Dialog](Settings-Dialog.md) — the dialog reached via
+- [Settings Dialog](Settings-Dialog) — the dialog reached via
   **Settings → Settings…**
-- [Input & Controls](Input-and-Controls.md) — full keyboard / mouse /
+- [Input & Controls](Input-and-Controls) — full keyboard / mouse /
   gamepad reference, including how to rebind navigation keys
-- [View Modes](View-Modes.md) — what the toolbar's view dropdown
+- [View Modes](View-Modes) — what the toolbar's view dropdown
   switches between
-- [Search, Sort & Filter](Search-Sort-Filter.md) — what the toolbar's
+- [Search, Sort & Filter](Search-Sort-Filter) — what the toolbar's
   search bar and filter dropdown control
 
 ## For developers

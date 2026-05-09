@@ -149,10 +149,10 @@ Beyond logging, a few env vars affect runtime behavior:
 | `KARTEND_SMOKE_TEST_EXIT_MS` | Auto-exit after the specified milliseconds. Used by CI smoke tests; set this when you want a timed Kartend run for benchmarks. |
 | `QT_QPA_PLATFORM` | Qt platform plugin. `wayland` / `xcb` / `offscreen` (for headless). |
 | `QT_STYLE_OVERRIDE` | Force a Qt style (`fusion`, `breeze`, etc.). |
-| `QT_MEDIA_BACKEND` | Override Qt Multimedia's backend (`gstreamer`, `ffmpeg`). Useful if [video previews](Video-Previews.md) misbehave. |
+| `QT_MEDIA_BACKEND` | Override Qt Multimedia's backend (`gstreamer`, `ffmpeg`). Useful if [video previews](Video-Previews) misbehave. |
 | `QT_LOGGING_RULES` | Standard Qt rules. |
 | `KARTEND_LOG_RULES` | Kartend rules (same syntax, Kartend categories only). |
-| `XDG_CONFIG_HOME` / `XDG_DATA_HOME` / `XDG_CACHE_HOME` | Override config / data / cache directories. See [File Locations](File-Locations.md). |
+| `XDG_CONFIG_HOME` / `XDG_DATA_HOME` / `XDG_CACHE_HOME` | Override config / data / cache directories. See [File Locations](File-Locations). |
 | `HOME` | Standard Linux. Used as the base for `~` expansion in paths. |
 | `DESTDIR` | Honored by `cmake --install` and by Kartend's `--install` flag for staged installs. |
 | `ASAN_OPTIONS`, `UBSAN_OPTIONS`, `LSAN_OPTIONS` | Sanitizer behavior; only relevant if you built with `-DKARTEND_ENABLE_SANITIZERS=ON`. |
@@ -268,11 +268,11 @@ symbols). See [building.md](https://github.com/EtherAura/Kartend/blob/main/docs/
 
 ## Where to next
 
-- [Troubleshooting](Troubleshooting.md) — symptom-based fixes
+- [Troubleshooting](Troubleshooting) — symptom-based fixes
 - [Building → Sanitizers](https://github.com/EtherAura/Kartend/blob/main/docs/building.md) — running with ASan / UBSan
   for memory issues
 - [Testing](https://github.com/EtherAura/Kartend/blob/main/docs/testing.md) — CI logging conventions
-- [File Locations](File-Locations.md) — where logs / config live
+- [File Locations](File-Locations) — where logs / config live
 
 ## For developers
 

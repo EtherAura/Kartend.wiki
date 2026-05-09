@@ -2,10 +2,10 @@
 
 A first-run walkthrough. After this you'll have one collection on screen,
 artwork loading, and items launching. Once that works, jump to whichever
-feature page you need next from the [Home index](Home.md).
+feature page you need next from the [Home index](Home).
 
 For exhaustive option reference see
-[Configuration Reference](Configuration-Reference.md). For build / install
+[Configuration Reference](Configuration-Reference). For build / install
 instructions see the [project readme](https://github.com/EtherAura/Kartend/blob/main/readme.md) and
 [building.md](https://github.com/EtherAura/Kartend/blob/main/docs/building.md).
 
@@ -24,7 +24,7 @@ has, at minimum:
 Optionally a collection also has an **artwork directory**, a **video
 directory** for previews, and any number of per-collection appearance
 and launcher overrides. All of those are covered on the feature pages
-linked from [Home](Home.md).
+linked from [Home](Home).
 
 ## 1. First launch
 
@@ -42,7 +42,7 @@ Per-user state lives at:
 | `~/.local/share/kartend/kartend.db` | SQLite database — items, metadata, history |
 | `~/.cache/kartend/` | Pixmap cache, extracted-archive temp files, session state |
 
-See [File Locations](File-Locations.md) for the full layout.
+See [File Locations](File-Locations) for the full layout.
 
 ## 2. Add your first collection
 
@@ -64,7 +64,7 @@ See [File Locations](File-Locations.md) for the full layout.
    - **Launch Parameters** *(optional)* — extra arguments to pass before
      the file path (e.g. `--fs` for fullscreen).
    - **Core Path** *(RetroArch only)* — the libretro core `.so`. See
-     [Launchers](Launchers.md) for emulator-specific examples.
+     [Launchers](Launchers) for emulator-specific examples.
 6. Click **Save**. Kartend scans the media directory and populates the
    grid.
 
@@ -72,7 +72,7 @@ See [File Locations](File-Locations.md) for the full layout.
 > **Paths & Extensions**, **Launcher**. Underlying INI keys: `name`,
 > `mediaDirectory`, `artworkDirectory`, `extensions`, `launcherPath`,
 > `launchParameters`, `corePath`. See
-> [Configuration Reference](Configuration-Reference.md) for every key.
+> [Configuration Reference](Configuration-Reference) for every key.
 
 ### Minimal example (config file)
 
@@ -111,12 +111,12 @@ all are configurable.
 | `F1`                    | Show in-app keyboard shortcut reference       |
 | `F11`                   | Toggle fullscreen                             |
 
-The full shortcut list lives in [Input & Controls](Input-and-Controls.md)
+The full shortcut list lives in [Input & Controls](Input-and-Controls)
 and is rebindable under **Settings → General**.
 
 Mouse defaults: single-click selects, double-click launches, middle-click
 toggles a video preview in the sidebar, right-click opens a context menu.
-See [Input & Controls](Input-and-Controls.md#mouse).
+See [Input & Controls](Input-and-Controls#mouse).
 
 ## 4. Add cover artwork
 
@@ -140,7 +140,7 @@ can:
 
 For more ways to manage artwork — extra types like `boxfront` /
 `screenshot` / `marquee`, manual per-item links, the sidebar gallery —
-see [Artwork](Artwork.md).
+see [Artwork](Artwork).
 
 ## 5. Organize with subcollections
 
@@ -167,7 +167,7 @@ visually.
 
 A collection can also have **Linked Parents** — alias references that
 make it appear under multiple parents simultaneously without copying it.
-See [Collections](Collections.md#linked-parents).
+See [Collections](Collections#linked-parents).
 
 ## 6. Tune the look
 
@@ -175,18 +175,18 @@ Per-collection appearance — tile size, spacing, fonts, colors,
 backgrounds — is editable from the Settings Dialog or directly in the
 config file. The defaults are deliberately neutral; once you're happy
 with one collection's look you can copy it to others using the
-[Apply Settings](Settings-Dialog.md#apply-settings) workflow.
+[Apply Settings](Settings-Dialog#apply-settings) workflow.
 
 Highlights:
 
 - **Backgrounds** — solid color, image wallpaper, or looping video.
-  See [Themes & Appearance](Themes-and-Appearance.md).
+  See [Themes & Appearance](Themes-and-Appearance).
 - **Sidebar** — toggle with `F9`; choose **Overlay** (floats over the
   grid) or **Expand** (docks and shrinks the grid). See
-  [Sidebar & Details Pane](Sidebar-and-Details-Pane.md).
+  [Sidebar & Details Pane](Sidebar-and-Details-Pane).
 - **View modes** — Grid (default), List, Cover Flow, Horizontal. Switch
   with `Ctrl+1`/`Ctrl+2`/`Ctrl+3`/`Ctrl+4` or the toolbar's view
-  dropdown. See [View Modes](View-Modes.md).
+  dropdown. See [View Modes](View-Modes).
 
 ## 7. Persistent selection and resume
 
@@ -197,7 +197,7 @@ Disable this if you'd rather always start at the first item.
 
 If **Resume Focus Splash** is enabled, returning to Kartend after
 launching an item briefly displays a splash before the grid re-appears.
-See [Splash Screens & Now Playing](Splash-and-Now-Playing.md).
+See [Splash Screens & Now Playing](Splash-and-Now-Playing).
 
 ## 8. Common next steps
 
@@ -206,27 +206,27 @@ Once you have one collection working, branching out is usually one of:
 - **More launchers** — add additional launchers per collection (e.g.
   RPCS3 *and* RetroArch for the same library), build reusable launcher
   presets, or override on a per-item basis. See
-  [Launchers](Launchers.md).
+  [Launchers](Launchers).
 - **More artwork** — add `boxfront`, `screenshot`, `marquee` artwork
   types and browse them in the sidebar gallery. See
-  [Artwork](Artwork.md).
+  [Artwork](Artwork).
 - **Playlists & Favorites** — build curated lists across collections.
-  See [Playlists & Favorites](Playlists-and-Favorites.md).
+  See [Playlists & Favorites](Playlists-and-Favorites).
 - **Statistics** — track play counts, last-played dates, total time
-  played. See [History & Statistics](History-and-Statistics.md).
+  played. See [History & Statistics](History-and-Statistics).
 - **Attract mode** — kiosk-style idle behavior. See
-  [Attract Mode](Attract-Mode.md).
+  [Attract Mode](Attract-Mode).
 - **Theming** — colors, vignette, parallax, backdrop blur, fonts. See
-  [Themes & Appearance](Themes-and-Appearance.md).
+  [Themes & Appearance](Themes-and-Appearance).
 
 ## Where to go next
 
-- [Configuration Reference](Configuration-Reference.md) — every config
+- [Configuration Reference](Configuration-Reference) — every config
   key, with defaults
-- [Troubleshooting](Troubleshooting.md) — fixes for common issues
-- [Input & Controls](Input-and-Controls.md) — full keyboard / mouse /
+- [Troubleshooting](Troubleshooting) — fixes for common issues
+- [Input & Controls](Input-and-Controls) — full keyboard / mouse /
   gamepad reference and how to rebind
-- [Settings Dialog](Settings-Dialog.md) — anatomy of every tab
+- [Settings Dialog](Settings-Dialog) — anatomy of every tab
 - [building.md](https://github.com/EtherAura/Kartend/blob/main/docs/building.md) — building from source
 - [architecture.md](https://github.com/EtherAura/Kartend/blob/main/docs/architecture.md) — how Kartend is structured
   internally
