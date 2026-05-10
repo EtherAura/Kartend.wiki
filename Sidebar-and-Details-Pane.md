@@ -281,7 +281,7 @@ serif details pane.
 ## For developers
 
 - Sidebar UI: [src/ui/widgets/detailspane.ui](https://github.com/EtherAura/Kartend/tree/main/src/ui/widgets) +
-  [src/modules/detailspane/](https://github.com/EtherAura/Kartend/tree/main/src/modules/detailspane)
+  [src/modules/detailspane/](https://github.com/EtherAura/Kartend/blob/main/src/modules/detailspane)
   (`DetailsPaneManager`).
 - Visibility & external-hide flag: `SidebarManager` keeps both
   the persisted `sidebarVisible` and an in-memory "external hide"

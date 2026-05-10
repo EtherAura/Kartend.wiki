@@ -290,11 +290,11 @@ For per-type filtering, file a feature request.
 
 ## For developers
 
-- Search: [src/modules/search/](https://github.com/EtherAura/Kartend/tree/main/src/modules/search) (`SearchManager`)
+- Search: [src/modules/search/](https://github.com/EtherAura/Kartend/blob/main/src/modules/search) (`SearchManager`)
   manages the search bar; FTS5 query layer is in
-  [src/modules/query/](https://github.com/EtherAura/Kartend/tree/main/src/modules/query) (`QueryManager`).
+  [src/modules/query/](https://github.com/EtherAura/Kartend/blob/main/src/modules/query) (`QueryManager`).
 - Title pattern stripping: `TitleFilter` (per-collection,
-  [src/modules/filter/](https://github.com/EtherAura/Kartend/tree/main/src/modules/filter)).
+  [src/modules/filter/](https://github.com/EtherAura/Kartend/blob/main/src/modules/filter)).
 - Sort: applied in `QueryManager` at SQL level for `sortMode`.
 - Filter pipeline: `FilterManager` owns the active filter set;
   `ScrollManager` consumes the filtered index list and maps visual

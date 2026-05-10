@@ -279,7 +279,7 @@ A future plain-text export format is a wishlist item.
 
 ## For developers
 
-- Manager: [src/modules/kart/](https://github.com/EtherAura/Kartend/tree/main/src/modules/kart) (`KartManager`,
+- Manager: [src/modules/kart/](https://github.com/EtherAura/Kartend/blob/main/src/modules/kart) (`KartManager`,
   `KartReader`, `KartWriter`, `KartManifest`, `KartMerge`).
 - Compression: zstd via `KARTEND_HAS_ZSTD` (CMake-time toggle); zlib
   fallback uses Qt's built-in `qCompress`.

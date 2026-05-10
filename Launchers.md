@@ -346,7 +346,7 @@ launchParameters=--fullscreen --verbose
 
 ## For developers
 
-- Launch pipeline: [src/modules/launch/](https://github.com/EtherAura/Kartend/tree/main/src/modules/launch)
+- Launch pipeline: [src/modules/launch/](https://github.com/EtherAura/Kartend/blob/main/src/modules/launch)
   (`LaunchManager`, validators, `LaunchUtils`).
 - Preset resolution: `LauncherUtils::resolvePreset(config, presets)` in
   [src/utils/](https://github.com/EtherAura/Kartend/tree/main/src/utils) — call this before reading

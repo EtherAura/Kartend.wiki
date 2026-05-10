@@ -49,6 +49,7 @@ Settings Dialog are saved immediately.
 | `wrapNavigation` | bool | `false` | Wrap selection at grid edges. |
 | `selectItemOnHover` | bool | `false` | Auto-select when the pointer enters a tile. |
 | `startupCollection` | string | empty | Open this collection on launch. Empty = first root collection. |
+| `useHomeView` | bool | `false` | Open a synthetic Home view at startup that shows one tile per root collection. Takes effect when `startupCollection` is empty. `Back` from any root-level collection returns here. See [Shell Collections](Shell-Collections#nesting-shells). |
 
 ### Performance & caching
 
@@ -446,7 +447,7 @@ hideMissingArtwork=true
 - The two structs are `GeneralSettings` and `CollectionConfig` in
   [src/utils/collectionutils.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/collectionutils.h).
 - INI read/write happens in
-  [src/modules/settings/settingsmanager*.cpp](https://github.com/EtherAura/Kartend/tree/main/src/modules/settings);
+  [src/modules/settings/settingsmanager*.cpp](https://github.com/EtherAura/Kartend/blob/main/src/modules/settings);
   validation is in `configvalidation*.cpp` next to it.
 - Adding a new key: extend the struct, add load/save in
   `settingsmanager`, add UI in

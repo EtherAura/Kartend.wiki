@@ -281,7 +281,7 @@ For the master list see [Configuration Reference](Configuration-Reference).
   (`src/modules/navigation/`). Parent-index → name resolution happens
   there.
 - Linked-parent rewrites on rename are in
-  [src/modules/settings/settingsdialogtree.cpp](https://github.com/EtherAura/Kartend/tree/main/src/modules/settings).
+  [src/modules/settings/settingsdialogtree.cpp](https://github.com/EtherAura/Kartend/blob/main/src/modules/settings).
 - Virtual subfolder collections are synthesized at scan time by
   `QueryManager`; they have `isSubcollection=true` but no INI section
   and no UUID. Look for `currentSubfolder` in

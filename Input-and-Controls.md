@@ -303,10 +303,10 @@ Zoom ................ Ctrl+= / Ctrl+- / Ctrl+0
 
 ## For developers
 
-- Keyboard handling: [src/modules/keyboard/](https://github.com/EtherAura/Kartend/tree/main/src/modules/keyboard) (`KeyboardManager`,
+- Keyboard handling: [src/modules/keyboard/](https://github.com/EtherAura/Kartend/blob/main/src/modules/keyboard) (`KeyboardManager`,
   `ArrowNavigationHandler`, `AlphabeticNavigationHandler`).
-- Mouse handling: [src/modules/mouse/](https://github.com/EtherAura/Kartend/tree/main/src/modules/mouse) (`MouseManager`).
-- Gamepad: [src/modules/gamepad/](https://github.com/EtherAura/Kartend/tree/main/src/modules/gamepad). Backend
+- Mouse handling: [src/modules/mouse/](https://github.com/EtherAura/Kartend/blob/main/src/modules/mouse) (`MouseManager`).
+- Gamepad: [src/modules/gamepad/](https://github.com/EtherAura/Kartend/blob/main/src/modules/gamepad). Backend
   selection happens at compile time via
   `KARTEND_HAS_QT_GAMEPAD` / `KARTEND_HAS_SDL2_GAMEPAD` (see
   [CMakeLists.txt](https://github.com/EtherAura/Kartend/blob/main/CMakeLists.txt)).

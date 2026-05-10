@@ -290,14 +290,14 @@ Toggleable per-collection; combines with search and other filters.
 
 ## For developers
 
-- Loading: [src/modules/artwork/](https://github.com/EtherAura/Kartend/tree/main/src/modules/artwork)
+- Loading: [src/modules/artwork/](https://github.com/EtherAura/Kartend/blob/main/src/modules/artwork)
   (`ArtworkManager` orchestrates), with worker functions in
   `artworkutils.cpp`. The pool is `QtConcurrent`-backed.
-- Cache: [src/modules/cache/](https://github.com/EtherAura/Kartend/tree/main/src/modules/cache) (`CacheManager`)
+- Cache: [src/modules/cache/](https://github.com/EtherAura/Kartend/blob/main/src/modules/cache) (`CacheManager`)
   hosts the in-memory LRU and disk persistence.
 - Per-item manual links table: `item_artwork(collection_uuid, source_path,
   artwork_type, artwork_file)` in SQLite. See
-  [src/modules/database/itemartworkstore.h](https://github.com/EtherAura/Kartend/tree/main/src/modules/database).
+  [src/modules/database/itemartworkstore.h](https://github.com/EtherAura/Kartend/blob/main/src/modules/database).
 - Sidebar gallery layout: `MetadataSidebar` in
   [src/ui/widgets/](https://github.com/EtherAura/Kartend/tree/main/src/ui/widgets). The gallery tabs are
   constructed dynamically from the union of standard types found and

@@ -239,11 +239,11 @@ need to compile out the relevant SQL (no runtime toggle today).
 
 ## For developers
 
-- Stores: [src/modules/database/](https://github.com/EtherAura/Kartend/tree/main/src/modules/database)
+- Stores: [src/modules/database/](https://github.com/EtherAura/Kartend/blob/main/src/modules/database)
   (`HistoryStore`, `UsageStatsStore`).
 - Statistics dialog: [src/ui/dialogs/statisticsdialog.h](https://github.com/EtherAura/Kartend/tree/main/src/ui/dialogs).
 - Schema: see the migrations in
-  [src/modules/database/dbmigrations.cpp](https://github.com/EtherAura/Kartend/tree/main/src/modules/database).
+  [src/modules/database/dbmigrations.cpp](https://github.com/EtherAura/Kartend/blob/main/src/modules/database).
   `items` (with `play_count`, `last_played`), `launch_history`
   (`timestamp`, `collection_uuid`, `source_path`, `duration_seconds`).
 - Launch hook: `LaunchManager` calls `UsageStatsStore::recordLaunch()`

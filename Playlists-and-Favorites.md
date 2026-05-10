@@ -232,7 +232,7 @@ reserved_kind ('' or            source_path
 
 ## For developers
 
-- Manager: [src/modules/playlist/](https://github.com/EtherAura/Kartend/tree/main/src/modules/playlist)
+- Manager: [src/modules/playlist/](https://github.com/EtherAura/Kartend/blob/main/src/modules/playlist)
   (`PlaylistManager`).
 - Schema: `playlists` and `playlist_items` tables, defined in the
   database migrations.

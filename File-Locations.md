@@ -284,12 +284,12 @@ manifest if your library lives elsewhere.
 - Path resolution: [src/utils/configutils.h](https://github.com/EtherAura/Kartend/tree/main/src/utils) +
   `settingsutils.cpp`. Uses `QStandardPaths::writableLocation()` for
   each XDG type.
-- Database setup: [src/modules/database/](https://github.com/EtherAura/Kartend/tree/main/src/modules/database)
+- Database setup: [src/modules/database/](https://github.com/EtherAura/Kartend/blob/main/src/modules/database)
   (`DatabaseManager`). Schema migrations live next to it.
-- Cache lifecycle: [src/modules/cache/](https://github.com/EtherAura/Kartend/tree/main/src/modules/cache)
+- Cache lifecycle: [src/modules/cache/](https://github.com/EtherAura/Kartend/blob/main/src/modules/cache)
   (`CacheManager`). Disk cache uses content-addressable hashing
   (SHA-256 of source path + dimensions).
 - Atomic file writes: see `architecture.md` —
   [Atomic File Writes](https://github.com/EtherAura/Kartend/blob/main/docs/architecture.md#atomic-file-writes) pattern
   used for `kartend.cfg` to avoid corruption on crash mid-write.
-- Fresh-install migration tests: `tests/test_dbmigrations.cpp`.
+- Fresh-install migration tests: `tests/utils/test_dbmigrations.cpp`.
