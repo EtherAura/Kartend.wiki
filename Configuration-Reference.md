@@ -445,10 +445,11 @@ hideMissingArtwork=true
 ## For developers
 
 - The two structs are `GeneralSettings` and `CollectionConfig` in
-  [src/utils/collectionutils.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/collectionutils.h).
+  [src/utils/app/collectionutils.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/app/collectionutils.h).
 - INI read/write happens in
-  [src/modules/settings/settingsmanager*.cpp](https://github.com/EtherAura/Kartend/blob/main/src/modules/settings);
-  validation is in `configvalidation*.cpp` next to it.
+  [src/modules/data/settings/settingsmanager*.cpp](https://github.com/EtherAura/Kartend/tree/main/src/modules/data/settings);
+  validation is in
+  [src/utils/fs/configvalidation.cpp](https://github.com/EtherAura/Kartend/blob/main/src/utils/fs/configvalidation.cpp).
 - Adding a new key: extend the struct, add load/save in
   `settingsmanager`, add UI in
   [src/ui/dialogs/settingsdialog\*.cpp](https://github.com/EtherAura/Kartend/tree/main/src/ui/dialogs), update

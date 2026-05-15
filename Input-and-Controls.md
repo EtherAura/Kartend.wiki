@@ -303,15 +303,15 @@ Zoom ................ Ctrl+= / Ctrl+- / Ctrl+0
 
 ## For developers
 
-- Keyboard handling: [src/modules/keyboard/](https://github.com/EtherAura/Kartend/blob/main/src/modules/keyboard) (`KeyboardManager`,
+- Keyboard handling: [src/modules/input/keyboard/](https://github.com/EtherAura/Kartend/tree/main/src/modules/input/keyboard) (`KeyboardManager`,
   `ArrowNavigationHandler`, `AlphabeticNavigationHandler`).
-- Mouse handling: [src/modules/mouse/](https://github.com/EtherAura/Kartend/blob/main/src/modules/mouse) (`MouseManager`).
-- Gamepad: [src/modules/gamepad/](https://github.com/EtherAura/Kartend/blob/main/src/modules/gamepad). Backend
+- Mouse handling: [src/modules/input/mouse/](https://github.com/EtherAura/Kartend/tree/main/src/modules/input/mouse) (`MouseManager`).
+- Gamepad: [src/modules/input/gamepad/](https://github.com/EtherAura/Kartend/tree/main/src/modules/input/gamepad). Backend
   selection happens at compile time via
   `KARTEND_HAS_QT_GAMEPAD` / `KARTEND_HAS_SDL2_GAMEPAD` (see
   [CMakeLists.txt](https://github.com/EtherAura/Kartend/blob/main/CMakeLists.txt)).
 - Rebinding storage: `GeneralSettings::keyNav*` etc. in
-  [src/utils/collectionutils.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/collectionutils.h).
+  [src/utils/app/collectionutils.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/app/collectionutils.h).
 - Repeat-interval logic for List view's special-case faster cadence:
   see `keyboardmanager*.cpp` for the view-aware path.
 - Hold-scroll: `MouseManager::startHoldScroll()` / `holdScrollTimer`.
