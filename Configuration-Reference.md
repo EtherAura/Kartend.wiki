@@ -453,7 +453,7 @@ hideMissingArtwork=true
   [src/utils/fs/configvalidation.cpp](https://github.com/EtherAura/Kartend/blob/main/src/utils/fs/configvalidation.cpp).
 - Adding a new key: extend the struct, add load/save in
   `settingsmanager`, add UI in
-  [src/ui/dialogs/settingsdialog\*.cpp](https://github.com/EtherAura/Kartend/tree/main/src/ui/dialogs), update
+  [src/ui/dialogs/settings/](https://github.com/EtherAura/Kartend/tree/main/src/ui/dialogs/settings), update
   `applysettingsdialog` if the key should be propagatable, and add a
   row to this page.
 - Keys that should *not* propagate to other collections (paths,
