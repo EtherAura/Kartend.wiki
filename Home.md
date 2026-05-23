@@ -47,6 +47,9 @@ and want to dig into a feature, the index below is grouped by purpose.
 
 - **[Playlists & Favorites](Playlists-and-Favorites)** — built-in
   Favorites, custom playlists, M3U / JSON import-export
+- **[Smart Playlists](Smart-Playlists)** — rule-driven playlists:
+  recently launched, most played, by extension, by date added, has
+  artwork
 - **[History & Statistics](History-and-Statistics)** — launch history,
   per-item play counts, Statistics dialog, runtime detection
 
@@ -64,11 +67,17 @@ and want to dig into a feature, the index below is grouped by purpose.
 
 - **[Attract Mode](Attract-Mode)** — idle screensaver-style behavior:
   autoscroll, advance selection, suspension during launch
+- **[Marquee](Marquee)** — secondary always-on-top window for
+  arcade-cabinet toppers: item artwork, collection icon, or looping
+  video, per screen
 - **[Backup & Sharing](Backup-and-Sharing)** — `.kart` package format,
   export, import, conflict policies, headless command-line workflow
 
 ### Reference
 
+- **[Scraper](Scraper)** — fetching metadata and artwork from TMDB,
+  MusicBrainz, OpenLibrary, ScreenScraper; batch scrape, rescrape
+  modes, DAT lookup, quotas, resume after crash
 - **[Scraper Credentials & Keychain](Keychain)** — how Kartend stores
   scraper passwords/API keys in the OS keychain, what the `@keychain`
   sentinel in `settings.ini` means, how to install the dependency on each
