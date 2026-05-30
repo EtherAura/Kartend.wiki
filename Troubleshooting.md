@@ -93,7 +93,7 @@ or replace with higher-resolution images.
 
 ### Generate placeholders for subfolders
 
-See [docs/subfolder-artwork.md](https://github.com/EtherAura/Kartend/blob/main/docs/subfolder-artwork.md) for the
+See [docs/dev/subfolder-artwork.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/subfolder-artwork.md) for the
 script that composes folder-art montages.
 
 ### Sidebar gallery shows empty / placeholder slots
@@ -243,7 +243,7 @@ subsequent navigation hits the in-memory + disk cache.
 
 For mechanical disks especially, decreasing the simultaneous batch
 size could help — currently this is a `UIConstants` tuneable, requires
-a rebuild. See [docs/constants.md](https://github.com/EtherAura/Kartend/blob/main/docs/constants.md).
+a rebuild. See [docs/dev/constants.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/constants.md).
 
 ### Cache grows too large
 
@@ -431,14 +431,14 @@ QT_QPA_PLATFORM=offscreen kartend --import-kart pkg.kart --to ~/data
 ## Build / install
 
 For build, dependency, and install issues see
-[building.md](https://github.com/EtherAura/Kartend/blob/main/docs/building.md). Quick pointers:
+[building.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/building.md). Quick pointers:
 
 | Issue | Doc |
 |-------|-----|
-| Missing Qt6 / dependencies | [building.md](https://github.com/EtherAura/Kartend/blob/main/docs/building.md) |
+| Missing Qt6 / dependencies | [building.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/building.md) |
 | `--install` fails | [readme.md → Installation](https://github.com/EtherAura/Kartend/blob/main/readme.md#installation) |
 | Uninstall didn't remove everything | [readme.md → Uninstalling](https://github.com/EtherAura/Kartend/blob/main/readme.md#uninstalling) |
-| CI passes locally but fails on GitHub | [building.md → CI parity](https://github.com/EtherAura/Kartend/blob/main/docs/building.md) |
+| CI passes locally but fails on GitHub | [building.md → CI parity](https://github.com/EtherAura/Kartend/blob/main/docs/dev/building.md) |
 
 ## Where to next
 
@@ -446,7 +446,7 @@ For build, dependency, and install issues see
   toggle
 - [File Locations](File-Locations) — where state lives, recovery paths
 - [Configuration Reference](Configuration-Reference) — every config key
-- [Building](https://github.com/EtherAura/Kartend/blob/main/docs/building.md) — build dependencies, common build errors
+- [Building](https://github.com/EtherAura/Kartend/blob/main/docs/dev/building.md) — build dependencies, common build errors
 
 ## Still stuck?
 

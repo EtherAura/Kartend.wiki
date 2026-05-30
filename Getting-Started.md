@@ -7,7 +7,7 @@ feature page you need next from the [Home index](Home).
 For exhaustive option reference see
 [Configuration Reference](Configuration-Reference). For build / install
 instructions see the [project readme](https://github.com/EtherAura/Kartend/blob/main/readme.md) and
-[building.md](https://github.com/EtherAura/Kartend/blob/main/docs/building.md).
+[building.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/building.md).
 
 ## What is a collection?
 
@@ -28,7 +28,7 @@ linked from [Home](Home).
 
 ## 1. First launch
 
-After installing (see [building.md](https://github.com/EtherAura/Kartend/blob/main/docs/building.md)) launch Kartend from
+After installing (see [building.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/building.md)) launch Kartend from
 your application menu, or run `kartend` from a terminal.
 
 ### New Library Wizard
@@ -303,6 +303,6 @@ Once you have one collection working, branching out is usually one of:
 - [Input & Controls](Input-and-Controls) — full keyboard / mouse /
   gamepad reference and how to rebind
 - [Settings Dialog](Settings-Dialog) — anatomy of every tab
-- [building.md](https://github.com/EtherAura/Kartend/blob/main/docs/building.md) — building from source
-- [architecture.md](https://github.com/EtherAura/Kartend/blob/main/docs/architecture.md) — how Kartend is structured
+- [building.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/building.md) — building from source
+- [architecture.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/architecture.md) — how Kartend is structured
   internally

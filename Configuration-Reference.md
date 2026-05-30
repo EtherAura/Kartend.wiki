@@ -549,12 +549,12 @@ hideMissingArtwork=true
 
 ## For developers
 
-- The two top-level structs are `GeneralSettings` and `CollectionConfig`.
-  Each lives in its own leaf header under
-  [src/utils/app/collection/](https://github.com/EtherAura/Kartend/tree/main/src/utils/app/collection);
-  [collectionutils.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/app/collectionutils.h) is an
-  umbrella that re-includes them.
-- Per-collection leaf clusters peeled out of the umbrella include
+- The two top-level structs are `GeneralSettings` and `CollectionConfig`,
+  each in its own leaf header under
+  [src/utils/app/collection/](https://github.com/EtherAura/Kartend/tree/main/src/utils/app/collection)
+  ([generalsettings.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/app/collection/generalsettings.h),
+  [collectionconfig.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/app/collection/collectionconfig.h)).
+- Per-collection leaf clusters split out of `CollectionConfig` include
   `ArchiveOptions`, `CollectionBackground`, `CollectionFilterPreferences`,
   `FolderBrowsingOptions`, `GridLayoutPreferences`, `LauncherConfig` /
   `LauncherProfile`, `LauncherPreset`, `ListViewOptions`, `ScraperOverrides`,

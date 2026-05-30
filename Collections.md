@@ -216,7 +216,7 @@ Related toggles (all per-collection, on the **Paths & Extensions** tab):
 
 Generated tiles use any matching artwork in the artwork directory; if
 none is found you can compose a placeholder by running the
-[subfolder artwork generator](https://github.com/EtherAura/Kartend/blob/main/docs/subfolder-artwork.md).
+[subfolder artwork generator](https://github.com/EtherAura/Kartend/blob/main/docs/dev/subfolder-artwork.md).
 
 > **Tip** — virtual folders are *runtime-only*. They don't get their
 > own INI section, can't be reparented, and don't carry per-folder
@@ -376,10 +376,10 @@ For the master list see [Configuration Reference](Configuration-Reference).
 ## For developers
 
 - The C++ struct is `CollectionConfig` in
-  [src/utils/app/collectionutils.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/app/collectionutils.h).
+  [src/utils/app/collection/collectionconfig.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/app/collection/collectionconfig.h).
   Every key in this page maps 1:1 to a struct member.
 - Hierarchy traversal goes through `CollectionHierarchyCache`
-  (`collectionutils.h`) and `NavigationStackManager`
+  (`collection/collectionhierarchycache.h`) and `NavigationStackManager`
   (`src/modules/input/navigation/`). Parent-index → name resolution
   happens there.
 - Linked-parent rewrites on rename are in
@@ -387,7 +387,7 @@ For the master list see [Configuration Reference](Configuration-Reference).
 - Virtual subfolder collections are synthesized at scan time by
   `QueryManager`; their in-memory `isSubcollection` flag is set but
   they have no INI section and no UUID. Look for `currentSubfolder`
-  in `collectionutils.h` to follow the runtime-only field that
+  in `collection/collectionconfig.h` to follow the runtime-only field that
   drives them.
 - Playlists are also synthesized as virtual collections (with the
   in-memory `isPlaylist` flag set); see

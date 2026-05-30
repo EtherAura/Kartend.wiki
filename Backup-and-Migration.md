@@ -28,7 +28,7 @@ typically zstd-compressed; readers verify the hash before extracting.
 ## What's inside a `.kart` package
 
 A `.kart` file is a length-prefixed, append-only container. The on-disk
-spec is in [docs/kart-format.md](https://github.com/EtherAura/Kartend/blob/main/docs/kart-format.md); the high-level
+spec is in [docs/dev/kart-format.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/kart-format.md); the high-level
 shape is:
 
 | Section | Contents |
@@ -278,7 +278,7 @@ path) are silently dropped — they don't become ghost rows.
 ## Compression
 
 `.kart` packages use **zstd compression** if zstd was available at
-build time (recommended; see [building.md](https://github.com/EtherAura/Kartend/blob/main/docs/building.md)) or **zlib
+build time (recommended; see [building.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/building.md)) or **zlib
 fallback** otherwise. Readers detect the codec per-entry from the
 header byte. zstd is faster and typically smaller; zlib is universal.
 
@@ -384,7 +384,7 @@ A future plain-text export format is a wishlist item.
   `kartmergedialog.h`, `kartprogressdialog.h`, `kartpreflightdialog.h`.
 - CLI entry point: [src/core/main.cpp](https://github.com/EtherAura/Kartend/blob/main/src/core/main.cpp);
   parsing in `cliargs.cpp`.
-- File format spec: [docs/kart-format.md](https://github.com/EtherAura/Kartend/blob/main/docs/kart-format.md).
+- File format spec: [docs/dev/kart-format.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/kart-format.md).
 - Playlist round-trip: see `KartManifest` (static + smart playlist
   serialization) and `KartManager::importBundle` for the rebind step
   that re-keys members against the imported collection UUIDs.

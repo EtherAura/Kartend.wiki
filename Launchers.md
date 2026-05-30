@@ -396,7 +396,7 @@ list usually explains why.
 - Launch pipeline: [src/modules/input/launch/](https://github.com/EtherAura/Kartend/tree/main/src/modules/input/launch)
   (`LaunchManager`, validators, `LaunchUtils`).
 - Preset resolution: `LauncherUtils::resolvePreset(config, presets)` in
-  [src/utils/app/collectionutils.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/app/collectionutils.h)
+  [src/utils/app/collection/launcherconfig.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/app/collection/launcherconfig.h)
   — call this before reading path/core/params from a launcher entry.
 - libretro detection: `LauncherUtils::usesLibretroCore(path)`.
 - Per-item override storage: `item_metadata.launcher_index` in SQLite
@@ -408,7 +408,7 @@ list usually explains why.
   module.
 - Adding a new launcher field (e.g. environment variables): extend
   `LauncherConfig` in
-  [src/utils/app/collectionutils.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/app/collectionutils.h),
+  [src/utils/app/collection/launcherconfig.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/app/collection/launcherconfig.h),
   add UI in `launchereditordialog`, propagate through serialization in
   `settingsmanager`, and update
   [Configuration Reference](Configuration-Reference).

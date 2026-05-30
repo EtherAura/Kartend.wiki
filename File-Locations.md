@@ -294,6 +294,6 @@ manifest if your library lives elsewhere.
   (`CacheManager`). Disk cache uses content-addressable hashing
   (SHA-256 of source path + dimensions).
 - Atomic file writes: see `architecture.md` —
-  [Atomic File Writes](https://github.com/EtherAura/Kartend/blob/main/docs/architecture.md#atomic-file-writes) pattern
+  [Atomic File Writes](https://github.com/EtherAura/Kartend/blob/main/docs/dev/architecture.md#atomic-file-writes) pattern
   used for `kartend.cfg` to avoid corruption on crash mid-write.
 - Fresh-install migration tests: `tests/utils/test_dbmigrations.cpp`.

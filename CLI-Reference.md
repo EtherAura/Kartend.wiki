@@ -101,7 +101,7 @@ QT_QPA_PLATFORM=offscreen kartend
 ```
 
 `QT_QPA_PLATFORM=offscreen` is what CI uses for unit and integration
-tests — see [testing.md](https://github.com/EtherAura/Kartend/blob/main/docs/testing.md).
+tests — see [testing.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/testing.md).
 
 ## Scripts and integration
 

@@ -219,7 +219,7 @@ loaded and which decoders are available. Pair with `gst-inspect-1.0
 
 ```bash
 QT_QPA_PLATFORM=offscreen \
-LSAN_OPTIONS="suppressions=$(pwd)/.lsan_suppressions.txt" \
+LSAN_OPTIONS="suppressions=$(pwd)/tests/suppressions/lsan.txt" \
 ASAN_OPTIONS="detect_leaks=1:halt_on_error=1" \
 KARTEND_LOG_RULES="kartend.*=true" \
   ./build/sanitize/kartend
@@ -264,14 +264,14 @@ out of the box. On non-systemd setups you'll need to configure
 
 To get a useful core, build with debug info — `.scripts/build.sh
 --debug` or `.scripts/build.sh --relwithdebinfo` (release with
-symbols). See [building.md](https://github.com/EtherAura/Kartend/blob/main/docs/building.md).
+symbols). See [building.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/building.md).
 
 ## Where to next
 
 - [Troubleshooting](Troubleshooting) — symptom-based fixes
-- [Building → Sanitizers](https://github.com/EtherAura/Kartend/blob/main/docs/building.md) — running with ASan / UBSan
+- [Building → Sanitizers](https://github.com/EtherAura/Kartend/blob/main/docs/dev/building.md) — running with ASan / UBSan
   for memory issues
-- [Testing](https://github.com/EtherAura/Kartend/blob/main/docs/testing.md) — CI logging conventions
+- [Testing](https://github.com/EtherAura/Kartend/blob/main/docs/dev/testing.md) — CI logging conventions
 - [File Locations](File-Locations) — where logs / config live
 
 ## For developers

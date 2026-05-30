@@ -101,14 +101,14 @@ The wiki is intentionally end-user-leaning. Each page has a short
 *"For developers"* section at the bottom where it makes sense.
 Standalone developer documentation lives one level up:
 
-- **[Architecture](https://github.com/EtherAura/Kartend/blob/main/docs/architecture.md)** — module layout, manager
+- **[Architecture](https://github.com/EtherAura/Kartend/blob/main/docs/dev/architecture.md)** — module layout, manager
   ownership, threading model, signal flow
-- **[Building](https://github.com/EtherAura/Kartend/blob/main/docs/building.md)** — dependencies, build script,
+- **[Building](https://github.com/EtherAura/Kartend/blob/main/docs/dev/building.md)** — dependencies, build script,
   CMake options
-- **[Testing](https://github.com/EtherAura/Kartend/blob/main/docs/testing.md)** — unit and integration tests
-- **[Constants](https://github.com/EtherAura/Kartend/blob/main/docs/constants.md)** — `UIConstants` reference
-- **[Seed data](https://github.com/EtherAura/Kartend/blob/main/docs/seed-data.md)** — generating test libraries
-- **[Subfolder artwork generator](https://github.com/EtherAura/Kartend/blob/main/docs/subfolder-artwork.md)** — placeholder
+- **[Testing](https://github.com/EtherAura/Kartend/blob/main/docs/dev/testing.md)** — unit and integration tests
+- **[Constants](https://github.com/EtherAura/Kartend/blob/main/docs/dev/constants.md)** — `UIConstants` reference
+- **[Seed data](https://github.com/EtherAura/Kartend/blob/main/docs/dev/seed-data.md)** — generating test libraries
+- **[Subfolder artwork generator](https://github.com/EtherAura/Kartend/blob/main/docs/dev/subfolder-artwork.md)** — placeholder
   composites for virtual folders
 
 ## Conventions used in this wiki

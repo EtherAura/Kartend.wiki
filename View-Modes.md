@@ -123,7 +123,7 @@ scroll.
 Most Grid-view appearance keys (item width / height, corner radius,
 font size, background) apply identically. The carousel's animation
 timing is global and lives in `UIConstants`; tuning it requires a
-rebuild (see [docs/constants.md](https://github.com/EtherAura/Kartend/blob/main/docs/constants.md)).
+rebuild (see [docs/dev/constants.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/constants.md)).
 
 ### When to use Cover Flow
 
@@ -245,7 +245,7 @@ Specifics:
 ## For developers
 
 - View modes are a `ViewType` enum in
-  [src/utils/app/collectionutils.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/app/collectionutils.h).
+  [src/utils/app/collectiontypes.h](https://github.com/EtherAura/Kartend/blob/main/src/utils/app/collectiontypes.h).
 - Each mode is wired through `ScrollManager` and a corresponding
   view-engine class under [src/modules/input/scroll/](https://github.com/EtherAura/Kartend/tree/main/src/modules/input/scroll):
   - Grid / Horizontal share the `VirtualScrollEngine`.

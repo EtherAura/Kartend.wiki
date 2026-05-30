@@ -271,7 +271,7 @@ treated as inert (no matches) rather than corrupting the catalog.
 - Storage: `playlists.is_smart` flag and `playlists.smart_filter` JSON
   column (added as ALTER TABLE ADD COLUMN — safe on upgrade).
 - Context-menu entries are in
-  [interactionmanagercontextmenu.cpp](https://github.com/EtherAura/Kartend/blob/main/src/modules/input/interaction/interactionmanagercontextmenu.cpp);
+  [interactionmanager_contextmenu.cpp](https://github.com/EtherAura/Kartend/blob/main/src/modules/input/interaction/interactionmanager_contextmenu.cpp);
   the dialog is launched via
   [DialogController::runSmartPlaylistDialog](https://github.com/EtherAura/Kartend/blob/main/src/core/dialogcontroller.cpp).
 - Adding a new filter kind: extend `SmartFilter::Kind`, add a tag in

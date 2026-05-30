@@ -253,7 +253,7 @@ render) are unaffected.
 
 When a collection has `includeContentSubfolders=true`, virtual folders
 appear as tiles. Folders rarely have their own artwork — the
-[subfolder artwork generator](https://github.com/EtherAura/Kartend/blob/main/docs/subfolder-artwork.md) is a Python
+[subfolder artwork generator](https://github.com/EtherAura/Kartend/blob/main/docs/dev/subfolder-artwork.md) is a Python
 helper that composes a 2×2 (or 3×3) montage of the artwork *inside*
 each folder, saving it as the folder's tile.
 
@@ -273,7 +273,7 @@ artworkDirectory=~/Videos/Films/_folder-art
 includeArtworkSubfolders=true
 ```
 
-See [docs/subfolder-artwork.md](https://github.com/EtherAura/Kartend/blob/main/docs/subfolder-artwork.md) for the full
+See [docs/dev/subfolder-artwork.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/subfolder-artwork.md) for the full
 script reference and how to tune the montage layout.
 
 ## Header logo (separate from artwork)
@@ -398,7 +398,7 @@ Toggleable per-collection; combines with search and other filters.
   with the modifier check using `GeneralSettings::artworkCycleModifier`.
 - Subfolder artwork generator: a standalone Python script,
   [.scripts/subfolder_art_generator.py](https://github.com/EtherAura/Kartend/blob/main/.scripts/subfolder_art_generator.py)
-  — see [docs/subfolder-artwork.md](https://github.com/EtherAura/Kartend/blob/main/docs/subfolder-artwork.md).
+  — see [docs/dev/subfolder-artwork.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/subfolder-artwork.md).
 - Adding a new standard artwork type: extend the standard-types list
   in `artworkutils.h`, add the suffix-match logic, expose in the
   gallery widget. Custom types don't require code changes.

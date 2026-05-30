@@ -233,7 +233,7 @@ Kartend tries one of two backends, in order:
 2. **SDL2** — fallback. Picked up if `libsdl2` is installed.
 
 If neither is available the **Gamepad** section in Settings is hidden.
-See [Building → Optional Qt6Gamepad / SDL2](https://github.com/EtherAura/Kartend/blob/main/docs/building.md) and the
+See [Building → Optional Qt6Gamepad / SDL2](https://github.com/EtherAura/Kartend/blob/main/docs/dev/building.md) and the
 distro-specific [Launchers + dependencies](https://github.com/EtherAura/Kartend/blob/main/readme.md#dependencies).
 
 ### Default bindings
