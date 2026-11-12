@@ -443,8 +443,8 @@ For build, dependency, and install issues see
 | Issue | Doc |
 |-------|-----|
 | Missing Qt6 / dependencies | [building.md](https://github.com/EtherAura/Kartend/blob/main/docs/dev/building.md) |
-| `--install` fails | [readme.md → Installation](https://github.com/EtherAura/Kartend/blob/main/readme.md#installation) |
-| Uninstall didn't remove everything | [readme.md → Uninstalling](https://github.com/EtherAura/Kartend/blob/main/readme.md#uninstalling) |
+| `--install` fails | [Installation](Installation) |
+| Uninstall didn't remove everything | [Uninstalling](Installation#uninstalling) |
 | CI passes locally but fails on GitHub | [building.md → CI parity](https://github.com/EtherAura/Kartend/blob/main/docs/dev/building.md) |
 
 ## Where to next
